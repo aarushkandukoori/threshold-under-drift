@@ -49,7 +49,9 @@ Rules (each decides on point t from the past only)
                           latest change flagged by flag_changes() on, and drops
                           confirmations from before it. changes=None gives the version
                           of 24 November 2026, which used the 500 points before the false
-                          alarm even when they straddled a change.
+                          alarm even when they straddled a change. changes="scs" or
+                          "scs-split" takes the reset points from the online SCS-style
+                          segmenter instead (third follow-up, run_segments.py).
   rollback_on_incidents   checked alerts only. Follows the rolling-500 proposal. When at
                           least 8 of the last 10 returned labels are confirmed incidents,
                           it drops back to the lowest threshold at which one of those
@@ -71,7 +73,7 @@ from collections import deque
 
 import numpy as np
 
-from thresholds import BUDGET, Q, rolling_threshold
+from thresholds import BUDGET, Q, rolling_threshold, scs_boundaries
 
 WINDOW = 500          # points in the rolling window (proposal and confirmed-normal rules)
 LAST = 10             # how many returned labels the gate looks at
@@ -153,6 +155,22 @@ def flag_changes(cal, s, recent=CHANGE_RECENT, ref_min=CHANGE_REF_MIN,
                 flags.append((t, start))
         last[t] = start
     return last, flags
+
+
+def reset_points(cal, s, how):
+    """last[t] (the latest reset point known before t) for a named reset rule:
+      "flag"       flag_changes(): the change test of the second follow-up
+      "scs"        scs_boundaries(): every switch of the online SCS-style segmenter, reset
+                   where the segmenter starts the new segment
+      "scs-split"  the same switches, reset at the least-squares split since the last reset
+    All of them use past scores only, never labels."""
+    if how == "flag":
+        return flag_changes(cal, s)[0]
+    if how == "scs":
+        return scs_boundaries(cal, s)[0]
+    if how == "scs-split":
+        return scs_boundaries(cal, s, place="split")[0]
+    raise ValueError(how)
 
 
 class Checks:
@@ -263,7 +281,11 @@ def raise_on_false_alarms(cal, s, y, delay, capacity, window=WINDOW, recent=RECE
       changes="flag" (default)  lo = the later of i + 1 - recent and the latest change that
                                 flag_changes() has flagged by now. A confirmation for a point
                                 before that change is dropped.
-      changes=array             the same, with last[t] given (from flag_changes).
+      changes="scs"             the same with the boundaries of the online SCS-style
+                                segmenter (third follow-up; "scs-split" places each reset at
+                                the least-squares split instead). See reset_points().
+      changes=array             the same, with last[t] given (from flag_changes or
+                                scs_boundaries).
       changes=None              lo = i + 1 - recent: the version of 24 November 2026. Right
                                 after a sustained anomaly those points are mostly the anomaly,
                                 whose many alarms were rarely checked, so the share of false
@@ -280,7 +302,7 @@ def raise_on_false_alarms(cal, s, y, delay, capacity, window=WINDOW, recent=RECE
     T = len(s)
     prop = rolling_threshold(cal, s, window)
     if isinstance(changes, str):
-        changes = flag_changes(cal, s)[0]
+        changes = reset_points(cal, s, changes)
     cap = float(np.quantile(cal, Q))         # start at the fixed threshold
     checks = Checks(T, delay, capacity)
     back = np.zeros(T, np.int8)              # 1 once the label of a checked alert is back

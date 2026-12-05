@@ -77,7 +77,7 @@ def rolling_confirmed_normal(cal, s, y, window, delay):
 
 
 # ------------------------------------------------------------------ SCS-style
-def scs_style(cal, s, k=None, recent=100, h=0.75, pct=0.90):
+def scs_style(cal, s, k=None, recent=100, h=0.75, pct=0.90, log=None):
     """Online, past-only version of Segmented Confidence Sequences (Li & Gautam, 2025).
 
     - Regimes: the score stream is split into segments online. A new segment starts when
@@ -90,6 +90,8 @@ def scs_style(cal, s, k=None, recent=100, h=0.75, pct=0.90):
       `pct` percentile of all past scores (the paper's percentile filter).
     The paper segments with APCA or k-means over the series; this version has to find
     segments from the past only, so it uses the mean-shift test above instead.
+    log: a list; each switch of segment is appended as (known from, segment start, segment
+    id, reopened). scs_boundaries() below gives the same switches as reset points.
     """
     if k is None:
         k = budget_k(cal)
@@ -137,7 +139,79 @@ def scs_style(cal, s, k=None, recent=100, h=0.75, pct=0.90):
                     gm[0] += recent_vals.sum(); gm[1] += (recent_vals ** 2).sum(); gm[2] += recent
                     cur = match
                 seg_start = t + 1 - recent
+                if log is not None:
+                    log.append((t + 1, seg_start, cur, match is not None))
     return alarms
+
+
+def scs_boundaries(cal, s, recent=100, h=0.75, place="window", edge=10):
+    """The segment boundaries of scs_style, as reset points for another rule.
+
+    Runs the same online segmentation as scs_style (same settings, same arithmetic; a test
+    checks that the switches match) and never looks at labels. A boundary is any switch: a
+    new segment, or an earlier segment reopened because the recent scores match it again.
+    The switch made after seeing point t is known from point t + 1 on.
+
+      place="window"  reset at the first point the segmenter gives the new segment: the
+                      start of the `recent` scores that triggered the switch. That can be up
+                      to `recent` points before the change itself.
+      place="split"   reset at the least-squares split of the scores since the previous
+                      reset point, the split APCA uses (it minimizes the summed squared
+                      deviations from the two means), at least `edge` points from either
+                      end. If that stretch is too short, the reset point stays put.
+
+    Returns (last, switches): last[t] = the latest reset point known before point t (0
+    before the first switch), and a list of (known from, segment start, reset point,
+    segment id, reopened)."""
+    if place not in ("window", "split"):
+        raise ValueError(place)
+    T = len(s)
+    segs = [[float(cal.sum()), float((cal ** 2).sum()), len(cal)]]  # as in scs_style
+    cur, seg_start, reset = 0, 0, 0
+    cs = np.concatenate([[0.0], np.cumsum(s)])
+    last = np.zeros(T, np.int64)
+    switches = []
+
+    def stats(g):
+        S, SS, c = g
+        mu = S / c
+        return mu, np.sqrt(max(SS / c - mu * mu, 1e-12))
+
+    for t in range(T):
+        last[t] = reset                      # uses scores before t only
+        g = segs[cur]; g[0] += s[t]; g[1] += s[t] ** 2; g[2] += 1
+        if t + 1 - seg_start >= recent:
+            r_mean = (cs[t + 1] - cs[t + 1 - recent]) / recent
+            mu, sd = stats(segs[cur])
+            if abs(r_mean - mu) > h * sd:
+                recent_vals = s[t + 1 - recent: t + 1]
+                g[0] -= recent_vals.sum(); g[1] -= (recent_vals ** 2).sum(); g[2] -= recent
+                match = None
+                for j, gj in enumerate(segs):
+                    if j == cur or gj[2] < recent:
+                        continue
+                    mj, sj = stats(gj)
+                    if abs(r_mean - mj) <= h * sj:
+                        match = j
+                        break
+                if match is None:
+                    segs.append([float(recent_vals.sum()), float((recent_vals ** 2).sum()), recent])
+                    cur = len(segs) - 1
+                else:
+                    gm = segs[match]
+                    gm[0] += recent_vals.sum(); gm[1] += (recent_vals ** 2).sum(); gm[2] += recent
+                    cur = match
+                seg_start = t + 1 - recent
+                if place == "window":
+                    reset = seg_start
+                else:
+                    k = np.arange(reset + edge, t + 2 - edge)   # left s[reset:k], right s[k:t+1]
+                    if len(k):
+                        n1, n2 = k - reset, t + 1 - k
+                        gap = (cs[t + 1] - cs[k]) / n2 - (cs[k] - cs[reset]) / n1
+                        reset = int(k[np.argmax(np.abs(gap) * np.sqrt(n1 * n2 / (n1 + n2)))])
+                switches.append((t + 1, seg_start, reset, cur, match is not None))
+    return last, switches
 
 
 # ------------------------------------------------------------------ MACS-style

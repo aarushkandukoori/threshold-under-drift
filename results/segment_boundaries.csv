@@ -1,0 +1,1807 @@
+stream,seed,detector,reset_rule,known_from,reset,segment_start,segment,reopened
+no shift,0,iforest,flag,,,,,
+no shift,0,iforest,scs,,,,,
+no shift,0,iforest,scs-split,,,,,
+sudden,0,iforest,flag,2022,2001,,,
+sudden,0,iforest,scs,2036,1936,1936,1,0
+sudden,0,iforest,scs-split,2036,2001,1936,1,0
+sustained anomaly,0,iforest,flag,4023,3999,,,
+sustained anomaly,0,iforest,flag,5026,5000,,,
+sustained anomaly,0,iforest,scs,4054,3954,3954,1,0
+sustained anomaly,0,iforest,scs,5064,4964,4964,0,1
+sustained anomaly,0,iforest,scs-split,4054,3999,3954,1,0
+sustained anomaly,0,iforest,scs-split,5064,5000,4964,0,1
+two anomalies,0,iforest,flag,4023,3999,,,
+two anomalies,0,iforest,flag,5026,5000,,,
+two anomalies,0,iforest,flag,6025,5999,,,
+two anomalies,0,iforest,flag,7028,7000,,,
+two anomalies,0,iforest,scs,4054,3954,3954,1,0
+two anomalies,0,iforest,scs,5064,4964,4964,0,1
+two anomalies,0,iforest,scs,6048,5948,5948,1,1
+two anomalies,0,iforest,scs,7060,6960,6960,0,1
+two anomalies,0,iforest,scs-split,4054,3999,3954,1,0
+two anomalies,0,iforest,scs-split,5064,5000,4964,0,1
+two anomalies,0,iforest,scs-split,6048,5999,5948,1,1
+two anomalies,0,iforest,scs-split,7060,7000,6960,0,1
+drift over 500,0,iforest,flag,2373,2267,,,
+drift over 500,0,iforest,scs,2336,2236,2236,1,0
+drift over 500,0,iforest,scs-split,2336,2170,2236,1,0
+drift over 2000,0,iforest,scs,3258,3158,3158,1,0
+drift over 2000,0,iforest,scs-split,3258,2928,3158,1,0
+drift over 2000,0,iforest,flag,,,,,
+no shift,0,knn,flag,,,,,
+no shift,0,knn,scs,,,,,
+no shift,0,knn,scs-split,,,,,
+sudden,0,knn,flag,2028,2001,,,
+sudden,0,knn,scs,2033,1933,1933,1,0
+sudden,0,knn,scs-split,2033,2001,1933,1,0
+sustained anomaly,0,knn,flag,4017,3999,,,
+sustained anomaly,0,knn,flag,5045,5000,,,
+sustained anomaly,0,knn,scs,4047,3947,3947,1,0
+sustained anomaly,0,knn,scs,5079,4979,4979,0,1
+sustained anomaly,0,knn,scs-split,4047,3999,3947,1,0
+sustained anomaly,0,knn,scs-split,5079,5000,4979,0,1
+two anomalies,0,knn,flag,4017,3999,,,
+two anomalies,0,knn,flag,5045,5000,,,
+two anomalies,0,knn,flag,6025,5999,,,
+two anomalies,0,knn,flag,7044,7000,,,
+two anomalies,0,knn,scs,4047,3947,3947,1,0
+two anomalies,0,knn,scs,5079,4979,4979,0,1
+two anomalies,0,knn,scs,6041,5941,5941,1,1
+two anomalies,0,knn,scs,7069,6969,6969,0,1
+two anomalies,0,knn,scs-split,4047,3999,3947,1,0
+two anomalies,0,knn,scs-split,5079,5000,4979,0,1
+two anomalies,0,knn,scs-split,6041,5999,5941,1,1
+two anomalies,0,knn,scs-split,7069,7000,6969,0,1
+drift over 500,0,knn,flag,2394,2267,,,
+drift over 500,0,knn,scs,2352,2252,2252,1,0
+drift over 500,0,knn,scs-split,2352,2242,2252,1,0
+drift over 2000,0,knn,scs,3098,2998,2998,1,0
+drift over 2000,0,knn,scs-split,3098,2598,2998,1,0
+drift over 2000,0,knn,flag,,,,,
+no shift,1,iforest,flag,,,,,
+no shift,1,iforest,scs,,,,,
+no shift,1,iforest,scs-split,,,,,
+sudden,1,iforest,flag,2026,2000,,,
+sudden,1,iforest,scs,2041,1941,1941,1,0
+sudden,1,iforest,scs-split,2041,2000,1941,1,0
+sustained anomaly,1,iforest,flag,4023,4000,,,
+sustained anomaly,1,iforest,flag,5037,4999,,,
+sustained anomaly,1,iforest,scs,4045,3945,3945,1,0
+sustained anomaly,1,iforest,scs,5072,4972,4972,0,1
+sustained anomaly,1,iforest,scs-split,4045,4000,3945,1,0
+sustained anomaly,1,iforest,scs-split,5072,4999,4972,0,1
+two anomalies,1,iforest,flag,4023,4000,,,
+two anomalies,1,iforest,flag,5037,4999,,,
+two anomalies,1,iforest,flag,6038,6002,,,
+two anomalies,1,iforest,flag,7035,7005,,,
+two anomalies,1,iforest,scs,4045,3945,3945,1,0
+two anomalies,1,iforest,scs,5072,4972,4972,0,1
+two anomalies,1,iforest,scs,6051,5951,5951,1,1
+two anomalies,1,iforest,scs,7080,6980,6980,0,1
+two anomalies,1,iforest,scs-split,4045,4000,3945,1,0
+two anomalies,1,iforest,scs-split,5072,4999,4972,0,1
+two anomalies,1,iforest,scs-split,6051,6002,5951,1,1
+two anomalies,1,iforest,scs-split,7080,7005,6980,0,1
+drift over 500,1,iforest,flag,2484,2298,,,
+drift over 500,1,iforest,scs,2347,2247,2247,1,0
+drift over 500,1,iforest,scs-split,2347,2189,2247,1,0
+drift over 2000,1,iforest,scs,3259,3159,3159,1,0
+drift over 2000,1,iforest,scs-split,3259,2934,3159,1,0
+drift over 2000,1,iforest,flag,,,,,
+no shift,1,knn,flag,,,,,
+no shift,1,knn,scs,,,,,
+no shift,1,knn,scs-split,,,,,
+sudden,1,knn,flag,2028,2000,,,
+sudden,1,knn,scs,2038,1938,1938,1,0
+sudden,1,knn,scs-split,2038,2000,1938,1,0
+sustained anomaly,1,knn,flag,4023,4000,,,
+sustained anomaly,1,knn,flag,5042,4999,,,
+sustained anomaly,1,knn,scs,4048,3948,3948,1,0
+sustained anomaly,1,knn,scs,5078,4978,4978,0,1
+sustained anomaly,1,knn,scs-split,4048,4000,3948,1,0
+sustained anomaly,1,knn,scs-split,5078,4999,4978,0,1
+two anomalies,1,knn,flag,4023,4000,,,
+two anomalies,1,knn,flag,5042,4999,,,
+two anomalies,1,knn,flag,6037,6002,,,
+two anomalies,1,knn,flag,7054,7000,,,
+two anomalies,1,knn,scs,4048,3948,3948,1,0
+two anomalies,1,knn,scs,5078,4978,4978,0,1
+two anomalies,1,knn,scs,6046,5946,5946,1,1
+two anomalies,1,knn,scs,7094,6994,6994,0,1
+two anomalies,1,knn,scs-split,4048,4000,3948,1,0
+two anomalies,1,knn,scs-split,5078,4999,4978,0,1
+two anomalies,1,knn,scs-split,6046,6002,5946,1,1
+two anomalies,1,knn,scs-split,7094,7000,6994,0,1
+drift over 500,1,knn,flag,2482,2247,,,
+drift over 500,1,knn,scs,2330,2230,2230,1,0
+drift over 500,1,knn,scs-split,2330,2232,2230,1,0
+drift over 2000,1,knn,scs,3262,3162,3162,1,0
+drift over 2000,1,knn,scs-split,3262,2917,3162,1,0
+drift over 2000,1,knn,flag,,,,,
+no shift,2,iforest,flag,,,,,
+no shift,2,iforest,scs,,,,,
+no shift,2,iforest,scs-split,,,,,
+sudden,2,iforest,flag,2043,2005,,,
+sudden,2,iforest,scs,2057,1957,1957,1,0
+sudden,2,iforest,scs-split,2057,2005,1957,1,0
+sustained anomaly,2,iforest,flag,4021,4001,,,
+sustained anomaly,2,iforest,flag,5036,5000,,,
+sustained anomaly,2,iforest,scs,4041,3941,3941,1,0
+sustained anomaly,2,iforest,scs,5073,4973,4973,0,1
+sustained anomaly,2,iforest,scs-split,4041,4001,3941,1,0
+sustained anomaly,2,iforest,scs-split,5073,5000,4973,0,1
+two anomalies,2,iforest,flag,4021,4001,,,
+two anomalies,2,iforest,flag,5036,5000,,,
+two anomalies,2,iforest,flag,6021,6002,,,
+two anomalies,2,iforest,flag,7034,7000,,,
+two anomalies,2,iforest,scs,4041,3941,3941,1,0
+two anomalies,2,iforest,scs,5073,4973,4973,0,1
+two anomalies,2,iforest,scs,6040,5940,5940,1,1
+two anomalies,2,iforest,scs,7071,6971,6971,0,1
+two anomalies,2,iforest,scs-split,4041,4001,3941,1,0
+two anomalies,2,iforest,scs-split,5073,5000,4973,0,1
+two anomalies,2,iforest,scs-split,6040,6002,5940,1,1
+two anomalies,2,iforest,scs-split,7071,6999,6971,0,1
+drift over 500,2,iforest,flag,2442,2335,,,
+drift over 500,2,iforest,scs,2429,2329,2329,1,0
+drift over 500,2,iforest,scs-split,2429,2329,2329,1,0
+drift over 2000,2,iforest,scs,3139,3039,3039,1,0
+drift over 2000,2,iforest,scs-split,3139,2874,3039,1,0
+drift over 2000,2,iforest,flag,,,,,
+no shift,2,knn,flag,,,,,
+no shift,2,knn,scs,,,,,
+no shift,2,knn,scs-split,,,,,
+sudden,2,knn,flag,2045,2005,,,
+sudden,2,knn,scs,2057,1957,1957,1,0
+sudden,2,knn,scs-split,2057,2005,1957,1,0
+sustained anomaly,2,knn,flag,4024,4001,,,
+sustained anomaly,2,knn,flag,5042,5000,,,
+sustained anomaly,2,knn,scs,4038,3938,3938,1,0
+sustained anomaly,2,knn,scs,5083,4983,4983,0,1
+sustained anomaly,2,knn,scs-split,4038,4001,3938,1,0
+sustained anomaly,2,knn,scs-split,5083,5000,4983,0,1
+two anomalies,2,knn,flag,4024,4001,,,
+two anomalies,2,knn,flag,5042,5000,,,
+two anomalies,2,knn,flag,6023,6002,,,
+two anomalies,2,knn,flag,7041,7000,,,
+two anomalies,2,knn,scs,4038,3938,3938,1,0
+two anomalies,2,knn,scs,5083,4983,4983,0,1
+two anomalies,2,knn,scs,6036,5936,5936,1,1
+two anomalies,2,knn,scs,7077,6977,6977,0,1
+two anomalies,2,knn,scs-split,4038,4001,3938,1,0
+two anomalies,2,knn,scs-split,5083,5000,4983,0,1
+two anomalies,2,knn,scs-split,6036,6002,5936,1,1
+two anomalies,2,knn,scs-split,7077,7000,6977,0,1
+drift over 500,2,knn,flag,2442,2335,,,
+drift over 500,2,knn,scs,2430,2330,2330,1,0
+drift over 500,2,knn,scs-split,2430,2335,2330,1,0
+drift over 2000,2,knn,scs,3397,3297,3297,1,0
+drift over 2000,2,knn,scs-split,3397,2864,3297,1,0
+drift over 2000,2,knn,flag,,,,,
+no shift,3,iforest,flag,,,,,
+no shift,3,iforest,scs,,,,,
+no shift,3,iforest,scs-split,,,,,
+sudden,3,iforest,flag,2032,2000,,,
+sudden,3,iforest,scs,2049,1949,1949,1,0
+sudden,3,iforest,scs-split,2049,2000,1949,1,0
+sustained anomaly,3,iforest,flag,4042,4004,,,
+sustained anomaly,3,iforest,flag,5037,5001,,,
+sustained anomaly,3,iforest,scs,4056,3956,3956,1,0
+sustained anomaly,3,iforest,scs,5073,4973,4973,0,1
+sustained anomaly,3,iforest,scs-split,4056,4004,3956,1,0
+sustained anomaly,3,iforest,scs-split,5073,5001,4973,0,1
+two anomalies,3,iforest,flag,4042,4004,,,
+two anomalies,3,iforest,flag,5037,5001,,,
+two anomalies,3,iforest,flag,6035,6000,,,
+two anomalies,3,iforest,flag,7041,7000,,,
+two anomalies,3,iforest,scs,4056,3956,3956,1,0
+two anomalies,3,iforest,scs,5073,4973,4973,0,1
+two anomalies,3,iforest,scs,6057,5957,5957,1,1
+two anomalies,3,iforest,scs,7074,6974,6974,0,1
+two anomalies,3,iforest,scs-split,4056,4004,3956,1,0
+two anomalies,3,iforest,scs-split,5073,5001,4973,0,1
+two anomalies,3,iforest,scs-split,6057,6000,5957,1,1
+two anomalies,3,iforest,scs-split,7074,7000,6974,0,1
+drift over 500,3,iforest,flag,2368,2328,,,
+drift over 500,3,iforest,scs,2386,2286,2286,1,0
+drift over 500,3,iforest,scs-split,2386,2318,2286,1,0
+drift over 2000,3,iforest,scs,3314,3214,3214,1,0
+drift over 2000,3,iforest,scs-split,3314,2592,3214,1,0
+drift over 2000,3,iforest,flag,,,,,
+no shift,3,knn,flag,,,,,
+no shift,3,knn,scs,,,,,
+no shift,3,knn,scs-split,,,,,
+sudden,3,knn,flag,2026,2000,,,
+sudden,3,knn,scs,2031,1931,1931,1,0
+sudden,3,knn,scs-split,2031,2000,1931,1,0
+sustained anomaly,3,knn,flag,4043,4004,,,
+sustained anomaly,3,knn,flag,5039,5001,,,
+sustained anomaly,3,knn,scs,4062,3962,3962,1,0
+sustained anomaly,3,knn,scs,5075,4975,4975,0,1
+sustained anomaly,3,knn,scs-split,4062,4004,3962,1,0
+sustained anomaly,3,knn,scs-split,5075,5001,4975,0,1
+two anomalies,3,knn,flag,4043,4004,,,
+two anomalies,3,knn,flag,5039,5001,,,
+two anomalies,3,knn,flag,6025,6000,,,
+two anomalies,3,knn,flag,7041,7000,,,
+two anomalies,3,knn,scs,4062,3962,3962,1,0
+two anomalies,3,knn,scs,5075,4975,4975,0,1
+two anomalies,3,knn,scs,6048,5948,5948,1,1
+two anomalies,3,knn,scs,7078,6978,6978,0,1
+two anomalies,3,knn,scs-split,4062,4004,3962,1,0
+two anomalies,3,knn,scs-split,5075,5001,4975,0,1
+two anomalies,3,knn,scs-split,6048,6000,5948,1,1
+two anomalies,3,knn,scs-split,7078,7000,6978,0,1
+drift over 500,3,knn,flag,2354,2318,,,
+drift over 500,3,knn,flag,2510,2472,,,
+drift over 500,3,knn,scs,2386,2286,2286,1,0
+drift over 500,3,knn,scs-split,2386,2306,2286,1,0
+drift over 2000,3,knn,scs,3313,3213,3213,1,0
+drift over 2000,3,knn,scs-split,3313,2592,3213,1,0
+drift over 2000,3,knn,flag,,,,,
+no shift,4,iforest,flag,,,,,
+no shift,4,iforest,scs,,,,,
+no shift,4,iforest,scs-split,,,,,
+sudden,4,iforest,flag,2038,2000,,,
+sudden,4,iforest,scs,2053,1953,1953,1,0
+sudden,4,iforest,scs-split,2053,2000,1953,1,0
+sustained anomaly,4,iforest,flag,4033,4002,,,
+sustained anomaly,4,iforest,flag,5033,4999,,,
+sustained anomaly,4,iforest,scs,4057,3957,3957,1,0
+sustained anomaly,4,iforest,scs,5075,4975,4975,0,1
+sustained anomaly,4,iforest,scs-split,4057,4002,3957,1,0
+sustained anomaly,4,iforest,scs-split,5075,4999,4975,0,1
+two anomalies,4,iforest,flag,4033,4002,,,
+two anomalies,4,iforest,flag,5033,4999,,,
+two anomalies,4,iforest,flag,6019,5999,,,
+two anomalies,4,iforest,flag,7037,7000,,,
+two anomalies,4,iforest,scs,4057,3957,3957,1,0
+two anomalies,4,iforest,scs,5075,4975,4975,0,1
+two anomalies,4,iforest,scs,6037,5937,5937,1,1
+two anomalies,4,iforest,scs,7072,6972,6972,0,1
+two anomalies,4,iforest,scs-split,4057,4002,3957,1,0
+two anomalies,4,iforest,scs-split,5075,4999,4975,0,1
+two anomalies,4,iforest,scs-split,6037,5999,5937,1,1
+two anomalies,4,iforest,scs-split,7072,7000,6972,0,1
+drift over 500,4,iforest,scs,2383,2283,2283,1,0
+drift over 500,4,iforest,scs-split,2383,2201,2283,1,0
+drift over 500,4,iforest,flag,,,,,
+drift over 2000,4,iforest,scs,3534,3434,3434,1,0
+drift over 2000,4,iforest,scs-split,3534,2941,3434,1,0
+drift over 2000,4,iforest,flag,,,,,
+no shift,4,knn,flag,,,,,
+no shift,4,knn,scs,,,,,
+no shift,4,knn,scs-split,,,,,
+sudden,4,knn,flag,2032,2000,,,
+sudden,4,knn,scs,2042,1942,1942,1,0
+sudden,4,knn,scs-split,2042,2000,1942,1,0
+sustained anomaly,4,knn,flag,4030,4002,,,
+sustained anomaly,4,knn,flag,5035,4999,,,
+sustained anomaly,4,knn,scs,4050,3950,3950,1,0
+sustained anomaly,4,knn,scs,5082,4982,4982,0,1
+sustained anomaly,4,knn,scs-split,4050,4002,3950,1,0
+sustained anomaly,4,knn,scs-split,5082,4999,4982,0,1
+two anomalies,4,knn,flag,4030,4002,,,
+two anomalies,4,knn,flag,5035,4999,,,
+two anomalies,4,knn,flag,6015,6002,,,
+two anomalies,4,knn,flag,7039,7000,,,
+two anomalies,4,knn,scs,4050,3950,3950,1,0
+two anomalies,4,knn,scs,5082,4982,4982,0,1
+two anomalies,4,knn,scs,6029,5929,5929,1,1
+two anomalies,4,knn,scs,7077,6977,6977,0,1
+two anomalies,4,knn,scs-split,4050,4002,3950,1,0
+two anomalies,4,knn,scs-split,5082,4999,4982,0,1
+two anomalies,4,knn,scs-split,6029,6002,5929,1,1
+two anomalies,4,knn,scs-split,7077,7000,6977,0,1
+drift over 500,4,knn,flag,2504,2311,,,
+drift over 500,4,knn,scs,2369,2269,2269,1,0
+drift over 500,4,knn,scs-split,2369,2301,2269,1,0
+drift over 2000,4,knn,scs,3267,3167,3167,1,0
+drift over 2000,4,knn,scs-split,3267,2678,3167,1,0
+drift over 2000,4,knn,flag,,,,,
+no shift,5,iforest,flag,,,,,
+no shift,5,iforest,scs,,,,,
+no shift,5,iforest,scs-split,,,,,
+sudden,5,iforest,flag,2026,1998,,,
+sudden,5,iforest,scs,2044,1944,1944,1,0
+sudden,5,iforest,scs-split,2044,1998,1944,1,0
+sustained anomaly,5,iforest,flag,4022,4002,,,
+sustained anomaly,5,iforest,flag,5033,5000,,,
+sustained anomaly,5,iforest,scs,4052,3952,3952,1,0
+sustained anomaly,5,iforest,scs,5064,4964,4964,0,1
+sustained anomaly,5,iforest,scs-split,4052,4002,3952,1,0
+sustained anomaly,5,iforest,scs-split,5064,5000,4964,0,1
+two anomalies,5,iforest,flag,4022,4002,,,
+two anomalies,5,iforest,flag,5033,5000,,,
+two anomalies,5,iforest,flag,6030,6001,,,
+two anomalies,5,iforest,flag,7028,7001,,,
+two anomalies,5,iforest,scs,4052,3952,3952,1,0
+two anomalies,5,iforest,scs,5064,4964,4964,0,1
+two anomalies,5,iforest,scs,6049,5949,5949,1,1
+two anomalies,5,iforest,scs,7065,6965,6965,0,1
+two anomalies,5,iforest,scs-split,4052,4002,3952,1,0
+two anomalies,5,iforest,scs-split,5064,5000,4964,0,1
+two anomalies,5,iforest,scs-split,6049,6001,5949,1,1
+two anomalies,5,iforest,scs-split,7065,7001,6965,0,1
+drift over 500,5,iforest,flag,2450,2253,,,
+drift over 500,5,iforest,scs,2389,2289,2289,1,0
+drift over 500,5,iforest,scs-split,2389,2097,2289,1,0
+drift over 2000,5,iforest,scs,3361,3261,3261,1,0
+drift over 2000,5,iforest,scs-split,3361,2918,3261,1,0
+drift over 2000,5,iforest,flag,,,,,
+no shift,5,knn,flag,,,,,
+no shift,5,knn,scs,,,,,
+no shift,5,knn,scs-split,,,,,
+sudden,5,knn,flag,2022,1998,,,
+sudden,5,knn,scs,2038,1938,1938,1,0
+sudden,5,knn,scs-split,2038,1998,1938,1,0
+sustained anomaly,5,knn,flag,4021,4002,,,
+sustained anomaly,5,knn,flag,5040,4999,,,
+sustained anomaly,5,knn,scs,4048,3948,3948,1,0
+sustained anomaly,5,knn,scs,5079,4979,4979,0,1
+sustained anomaly,5,knn,scs-split,4048,4002,3948,1,0
+sustained anomaly,5,knn,scs-split,5079,4999,4979,0,1
+two anomalies,5,knn,flag,4021,4002,,,
+two anomalies,5,knn,flag,5040,4999,,,
+two anomalies,5,knn,flag,6029,6001,,,
+two anomalies,5,knn,flag,7037,7000,,,
+two anomalies,5,knn,scs,4048,3948,3948,1,0
+two anomalies,5,knn,scs,5079,4979,4979,0,1
+two anomalies,5,knn,scs,6048,5948,5948,1,1
+two anomalies,5,knn,scs,7081,6981,6981,0,1
+two anomalies,5,knn,scs-split,4048,4002,3948,1,0
+two anomalies,5,knn,scs-split,5079,4999,4979,0,1
+two anomalies,5,knn,scs-split,6048,6001,5948,1,1
+two anomalies,5,knn,scs-split,7081,7000,6981,0,1
+drift over 500,5,knn,flag,2435,2253,,,
+drift over 500,5,knn,scs,2350,2250,2250,1,0
+drift over 500,5,knn,scs-split,2350,2114,2250,1,0
+drift over 2000,5,knn,scs,3356,3256,3256,1,0
+drift over 2000,5,knn,scs-split,3356,2936,3256,1,0
+drift over 2000,5,knn,flag,,,,,
+no shift,6,iforest,flag,,,,,
+no shift,6,iforest,scs,,,,,
+no shift,6,iforest,scs-split,,,,,
+sudden,6,iforest,flag,2027,2001,,,
+sudden,6,iforest,scs,2047,1947,1947,1,0
+sudden,6,iforest,scs-split,2047,2001,1947,1,0
+sustained anomaly,6,iforest,flag,4028,4000,,,
+sustained anomaly,6,iforest,flag,5042,5015,,,
+sustained anomaly,6,iforest,scs,4050,3950,3950,1,0
+sustained anomaly,6,iforest,scs,5082,4982,4982,0,1
+sustained anomaly,6,iforest,scs-split,4050,4000,3950,1,0
+sustained anomaly,6,iforest,scs-split,5082,5015,4982,0,1
+two anomalies,6,iforest,flag,4028,4000,,,
+two anomalies,6,iforest,flag,5042,5015,,,
+two anomalies,6,iforest,flag,6034,6002,,,
+two anomalies,6,iforest,flag,7030,7001,,,
+two anomalies,6,iforest,scs,4050,3950,3950,1,0
+two anomalies,6,iforest,scs,5082,4982,4982,0,1
+two anomalies,6,iforest,scs,6051,5951,5951,1,1
+two anomalies,6,iforest,scs,7068,6968,6968,0,1
+two anomalies,6,iforest,scs-split,4050,4000,3950,1,0
+two anomalies,6,iforest,scs-split,5082,5015,4982,0,1
+two anomalies,6,iforest,scs-split,6051,6002,5951,1,1
+two anomalies,6,iforest,scs-split,7068,7001,6968,0,1
+drift over 500,6,iforest,flag,2418,2375,,,
+drift over 500,6,iforest,scs,2423,2323,2323,1,0
+drift over 500,6,iforest,scs-split,2423,2375,2323,1,0
+drift over 2000,6,iforest,scs,3605,3505,3505,1,0
+drift over 2000,6,iforest,scs-split,3605,2950,3505,1,0
+drift over 2000,6,iforest,flag,,,,,
+no shift,6,knn,flag,,,,,
+no shift,6,knn,scs,,,,,
+no shift,6,knn,scs-split,,,,,
+sudden,6,knn,flag,2024,2001,,,
+sudden,6,knn,scs,2043,1943,1943,1,0
+sudden,6,knn,scs-split,2043,2001,1943,1,0
+sustained anomaly,6,knn,flag,4023,4000,,,
+sustained anomaly,6,knn,flag,5046,5005,,,
+sustained anomaly,6,knn,scs,4047,3947,3947,1,0
+sustained anomaly,6,knn,scs,5089,4989,4989,0,1
+sustained anomaly,6,knn,scs-split,4047,4000,3947,1,0
+sustained anomaly,6,knn,scs-split,5089,5005,4989,0,1
+two anomalies,6,knn,flag,4023,4000,,,
+two anomalies,6,knn,flag,5046,5005,,,
+two anomalies,6,knn,flag,6028,6002,,,
+two anomalies,6,knn,flag,7031,7001,,,
+two anomalies,6,knn,scs,4047,3947,3947,1,0
+two anomalies,6,knn,scs,5089,4989,4989,0,1
+two anomalies,6,knn,scs,6042,5942,5942,1,1
+two anomalies,6,knn,scs,7074,6974,6974,0,1
+two anomalies,6,knn,scs-split,4047,4000,3947,1,0
+two anomalies,6,knn,scs-split,5089,5005,4989,0,1
+two anomalies,6,knn,scs-split,6042,6002,5942,1,1
+two anomalies,6,knn,scs-split,7074,7001,6974,0,1
+drift over 500,6,knn,flag,2415,2373,,,
+drift over 500,6,knn,scs,2413,2313,2313,1,0
+drift over 500,6,knn,scs-split,2413,2267,2313,1,0
+drift over 2000,6,knn,scs,3582,3482,3482,1,0
+drift over 2000,6,knn,scs-split,3582,2903,3482,1,0
+drift over 2000,6,knn,flag,,,,,
+no shift,7,iforest,flag,,,,,
+no shift,7,iforest,scs,,,,,
+no shift,7,iforest,scs-split,,,,,
+sudden,7,iforest,flag,2032,2000,,,
+sudden,7,iforest,scs,2050,1950,1950,1,0
+sudden,7,iforest,scs-split,2050,2000,1950,1,0
+sustained anomaly,7,iforest,flag,4026,3997,,,
+sustained anomaly,7,iforest,flag,5044,5001,,,
+sustained anomaly,7,iforest,scs,4039,3939,3939,1,0
+sustained anomaly,7,iforest,scs,5092,4992,4992,0,1
+sustained anomaly,7,iforest,scs-split,4039,3997,3939,1,0
+sustained anomaly,7,iforest,scs-split,5092,5001,4992,0,1
+two anomalies,7,iforest,flag,4026,3997,,,
+two anomalies,7,iforest,flag,5044,5001,,,
+two anomalies,7,iforest,flag,6029,6002,,,
+two anomalies,7,iforest,flag,7038,7000,,,
+two anomalies,7,iforest,scs,4039,3939,3939,1,0
+two anomalies,7,iforest,scs,5092,4992,4992,0,1
+two anomalies,7,iforest,scs,6056,5956,5956,1,1
+two anomalies,7,iforest,scs,7069,6969,6969,0,1
+two anomalies,7,iforest,scs-split,4039,3997,3939,1,0
+two anomalies,7,iforest,scs-split,5092,5001,4992,0,1
+two anomalies,7,iforest,scs-split,6056,6000,5956,1,1
+two anomalies,7,iforest,scs-split,7069,7000,6969,0,1
+drift over 500,7,iforest,flag,2326,2177,,,
+drift over 500,7,iforest,scs,2325,2225,2225,1,0
+drift over 500,7,iforest,scs-split,2325,2177,2225,1,0
+drift over 2000,7,iforest,scs,3402,3302,3302,1,0
+drift over 2000,7,iforest,scs-split,3402,2926,3302,1,0
+drift over 2000,7,iforest,flag,,,,,
+no shift,7,knn,flag,,,,,
+no shift,7,knn,scs,,,,,
+no shift,7,knn,scs-split,,,,,
+sudden,7,knn,flag,2030,2000,,,
+sudden,7,knn,scs,2051,1951,1951,1,0
+sudden,7,knn,scs-split,2051,2000,1951,1,0
+sustained anomaly,7,knn,flag,4025,3997,,,
+sustained anomaly,7,knn,flag,5048,4998,,,
+sustained anomaly,7,knn,scs,4040,3940,3940,1,0
+sustained anomaly,7,knn,scs,5098,4998,4998,0,1
+sustained anomaly,7,knn,scs-split,4040,3997,3940,1,0
+sustained anomaly,7,knn,scs-split,5098,4998,4998,0,1
+two anomalies,7,knn,flag,4025,3997,,,
+two anomalies,7,knn,flag,5048,4998,,,
+two anomalies,7,knn,flag,6034,6002,,,
+two anomalies,7,knn,flag,7047,7000,,,
+two anomalies,7,knn,scs,4040,3940,3940,1,0
+two anomalies,7,knn,scs,5098,4998,4998,0,1
+two anomalies,7,knn,scs,6061,5961,5961,1,1
+two anomalies,7,knn,scs,7085,6985,6985,0,1
+two anomalies,7,knn,scs-split,4040,3997,3940,1,0
+two anomalies,7,knn,scs-split,5098,4998,4998,0,1
+two anomalies,7,knn,scs-split,6061,6002,5961,1,1
+two anomalies,7,knn,scs-split,7085,7000,6985,0,1
+drift over 500,7,knn,flag,2264,2239,,,
+drift over 500,7,knn,scs,2325,2225,2225,1,0
+drift over 500,7,knn,scs-split,2325,2239,2225,1,0
+drift over 2000,7,knn,scs,3400,3300,3300,1,0
+drift over 2000,7,knn,scs-split,3400,2926,3300,1,0
+drift over 2000,7,knn,flag,,,,,
+no shift,8,iforest,flag,,,,,
+no shift,8,iforest,scs,,,,,
+no shift,8,iforest,scs-split,,,,,
+sudden,8,iforest,flag,2023,1999,,,
+sudden,8,iforest,scs,2037,1937,1937,1,0
+sudden,8,iforest,scs-split,2037,1999,1937,1,0
+sustained anomaly,8,iforest,flag,4030,4001,,,
+sustained anomaly,8,iforest,flag,5031,4999,,,
+sustained anomaly,8,iforest,scs,4057,3957,3957,1,0
+sustained anomaly,8,iforest,scs,5069,4969,4969,0,1
+sustained anomaly,8,iforest,scs-split,4057,4000,3957,1,0
+sustained anomaly,8,iforest,scs-split,5069,4999,4969,0,1
+two anomalies,8,iforest,flag,4030,4001,,,
+two anomalies,8,iforest,flag,5031,4999,,,
+two anomalies,8,iforest,flag,6022,6002,,,
+two anomalies,8,iforest,flag,7032,6999,,,
+two anomalies,8,iforest,scs,4057,3957,3957,1,0
+two anomalies,8,iforest,scs,5069,4969,4969,0,1
+two anomalies,8,iforest,scs,6053,5953,5953,1,1
+two anomalies,8,iforest,scs,7062,6962,6962,0,1
+two anomalies,8,iforest,scs-split,4057,4000,3957,1,0
+two anomalies,8,iforest,scs-split,5069,4999,4969,0,1
+two anomalies,8,iforest,scs-split,6053,6000,5953,1,1
+two anomalies,8,iforest,scs-split,7062,6999,6962,0,1
+drift over 500,8,iforest,flag,2368,2201,,,
+drift over 500,8,iforest,scs,2366,2266,2266,1,0
+drift over 500,8,iforest,scs-split,2366,2201,2266,1,0
+drift over 2000,8,iforest,scs,3382,3282,3282,1,0
+drift over 2000,8,iforest,scs-split,3382,2747,3282,1,0
+drift over 2000,8,iforest,flag,,,,,
+no shift,8,knn,flag,,,,,
+no shift,8,knn,scs,,,,,
+no shift,8,knn,scs-split,,,,,
+sudden,8,knn,flag,2020,1999,,,
+sudden,8,knn,scs,2032,1932,1932,1,0
+sudden,8,knn,scs-split,2032,1999,1932,1,0
+sustained anomaly,8,knn,flag,4026,4001,,,
+sustained anomaly,8,knn,flag,5034,4999,,,
+sustained anomaly,8,knn,scs,4040,3940,3940,1,0
+sustained anomaly,8,knn,scs,5073,4973,4973,0,1
+sustained anomaly,8,knn,scs-split,4040,4001,3940,1,0
+sustained anomaly,8,knn,scs-split,5073,4995,4973,0,1
+two anomalies,8,knn,flag,4026,4001,,,
+two anomalies,8,knn,flag,5034,4999,,,
+two anomalies,8,knn,flag,6017,6004,,,
+two anomalies,8,knn,flag,7034,6999,,,
+two anomalies,8,knn,scs,4040,3940,3940,1,0
+two anomalies,8,knn,scs,5073,4973,4973,0,1
+two anomalies,8,knn,scs,6041,5941,5941,1,1
+two anomalies,8,knn,scs,7068,6968,6968,0,1
+two anomalies,8,knn,scs-split,4040,4001,3940,1,0
+two anomalies,8,knn,scs-split,5073,4995,4973,0,1
+two anomalies,8,knn,scs-split,6041,6004,5941,1,1
+two anomalies,8,knn,scs-split,7068,6999,6968,0,1
+drift over 500,8,knn,flag,2352,2203,,,
+drift over 500,8,knn,scs,2354,2254,2254,1,0
+drift over 500,8,knn,scs-split,2354,2203,2254,1,0
+drift over 2000,8,knn,scs,3397,3297,3297,1,0
+drift over 2000,8,knn,scs-split,3397,2747,3297,1,0
+drift over 2000,8,knn,flag,,,,,
+no shift,9,iforest,flag,,,,,
+no shift,9,iforest,scs,,,,,
+no shift,9,iforest,scs-split,,,,,
+sudden,9,iforest,flag,2019,2000,,,
+sudden,9,iforest,scs,2042,1942,1942,1,0
+sudden,9,iforest,scs-split,2042,2000,1942,1,0
+sustained anomaly,9,iforest,flag,4024,4000,,,
+sustained anomaly,9,iforest,flag,5027,5000,,,
+sustained anomaly,9,iforest,scs,4038,3938,3938,1,0
+sustained anomaly,9,iforest,scs,5064,4964,4964,0,1
+sustained anomaly,9,iforest,scs-split,4038,4000,3938,1,0
+sustained anomaly,9,iforest,scs-split,5064,5000,4964,0,1
+two anomalies,9,iforest,flag,4024,4000,,,
+two anomalies,9,iforest,flag,5027,5000,,,
+two anomalies,9,iforest,flag,6022,6006,,,
+two anomalies,9,iforest,flag,7033,6999,,,
+two anomalies,9,iforest,scs,4038,3938,3938,1,0
+two anomalies,9,iforest,scs,5064,4964,4964,0,1
+two anomalies,9,iforest,scs,6041,5941,5941,1,1
+two anomalies,9,iforest,scs,7069,6969,6969,0,1
+two anomalies,9,iforest,scs-split,4038,4000,3938,1,0
+two anomalies,9,iforest,scs-split,5064,5000,4964,0,1
+two anomalies,9,iforest,scs-split,6041,6004,5941,1,1
+two anomalies,9,iforest,scs-split,7069,6999,6969,0,1
+drift over 500,9,iforest,flag,2504,2282,,,
+drift over 500,9,iforest,scs,2363,2263,2263,1,0
+drift over 500,9,iforest,scs-split,2363,2116,2263,1,0
+drift over 2000,9,iforest,scs,3336,3236,3236,1,0
+drift over 2000,9,iforest,scs-split,3336,2545,3236,1,0
+drift over 2000,9,iforest,flag,,,,,
+no shift,9,knn,flag,,,,,
+no shift,9,knn,scs,,,,,
+no shift,9,knn,scs-split,,,,,
+sudden,9,knn,flag,2013,2000,,,
+sudden,9,knn,scs,2038,1938,1938,1,0
+sudden,9,knn,scs-split,2038,2000,1938,1,0
+sustained anomaly,9,knn,flag,4023,4005,,,
+sustained anomaly,9,knn,flag,5032,5000,,,
+sustained anomaly,9,knn,scs,4035,3935,3935,1,0
+sustained anomaly,9,knn,scs,5073,4973,4973,0,1
+sustained anomaly,9,knn,scs-split,4035,4005,3935,1,0
+sustained anomaly,9,knn,scs-split,5073,5000,4973,0,1
+two anomalies,9,knn,flag,4023,4005,,,
+two anomalies,9,knn,flag,5032,5000,,,
+two anomalies,9,knn,flag,6018,6004,,,
+two anomalies,9,knn,flag,7041,6999,,,
+two anomalies,9,knn,scs,4035,3935,3935,1,0
+two anomalies,9,knn,scs,5073,4973,4973,0,1
+two anomalies,9,knn,scs,6037,5937,5937,1,1
+two anomalies,9,knn,scs,7078,6978,6978,0,1
+two anomalies,9,knn,scs-split,4035,4005,3935,1,0
+two anomalies,9,knn,scs-split,5073,5000,4973,0,1
+two anomalies,9,knn,scs-split,6037,6004,5937,1,1
+two anomalies,9,knn,scs-split,7078,6999,6978,0,1
+drift over 500,9,knn,flag,2419,2282,,,
+drift over 500,9,knn,scs,2363,2263,2263,1,0
+drift over 500,9,knn,scs-split,2363,2209,2263,1,0
+drift over 2000,9,knn,scs,3250,3150,3150,1,0
+drift over 2000,9,knn,scs-split,3250,2545,3150,1,0
+drift over 2000,9,knn,flag,,,,,
+no shift,10,iforest,flag,,,,,
+no shift,10,iforest,scs,,,,,
+no shift,10,iforest,scs-split,,,,,
+sudden,10,iforest,flag,2028,1998,,,
+sudden,10,iforest,scs,2044,1944,1944,1,0
+sudden,10,iforest,scs-split,2044,1998,1944,1,0
+sustained anomaly,10,iforest,flag,4031,4000,,,
+sustained anomaly,10,iforest,flag,5031,5001,,,
+sustained anomaly,10,iforest,scs,4040,3940,3940,1,0
+sustained anomaly,10,iforest,scs,5061,4961,4961,0,1
+sustained anomaly,10,iforest,scs-split,4040,4000,3940,1,0
+sustained anomaly,10,iforest,scs-split,5061,5001,4961,0,1
+two anomalies,10,iforest,flag,4031,4000,,,
+two anomalies,10,iforest,flag,5031,5001,,,
+two anomalies,10,iforest,flag,6028,6000,,,
+two anomalies,10,iforest,flag,7029,7000,,,
+two anomalies,10,iforest,scs,4040,3940,3940,1,0
+two anomalies,10,iforest,scs,5061,4961,4961,0,1
+two anomalies,10,iforest,scs,6045,5945,5945,1,1
+two anomalies,10,iforest,scs,7068,6968,6968,0,1
+two anomalies,10,iforest,scs-split,4040,4000,3940,1,0
+two anomalies,10,iforest,scs-split,5061,5001,4961,0,1
+two anomalies,10,iforest,scs-split,6045,6000,5945,1,1
+two anomalies,10,iforest,scs-split,7068,7000,6968,0,1
+drift over 500,10,iforest,flag,2387,2146,,,
+drift over 500,10,iforest,scs,2366,2266,2266,1,0
+drift over 500,10,iforest,scs-split,2366,2146,2266,1,0
+drift over 2000,10,iforest,scs,3136,3036,3036,1,0
+drift over 2000,10,iforest,scs-split,3136,2452,3036,1,0
+drift over 2000,10,iforest,flag,,,,,
+no shift,10,knn,flag,,,,,
+no shift,10,knn,scs,,,,,
+no shift,10,knn,scs-split,,,,,
+sudden,10,knn,flag,2025,1998,,,
+sudden,10,knn,scs,2040,1940,1940,1,0
+sudden,10,knn,scs-split,2040,1998,1940,1,0
+sustained anomaly,10,knn,flag,4031,4000,,,
+sustained anomaly,10,knn,flag,5035,5001,,,
+sustained anomaly,10,knn,scs,4040,3940,3940,1,0
+sustained anomaly,10,knn,scs,5075,4975,4975,0,1
+sustained anomaly,10,knn,scs-split,4040,4000,3940,1,0
+sustained anomaly,10,knn,scs-split,5075,5001,4975,0,1
+two anomalies,10,knn,flag,4031,4000,,,
+two anomalies,10,knn,flag,5035,5001,,,
+two anomalies,10,knn,flag,6028,6000,,,
+two anomalies,10,knn,flag,7035,6999,,,
+two anomalies,10,knn,scs,4040,3940,3940,1,0
+two anomalies,10,knn,scs,5075,4975,4975,0,1
+two anomalies,10,knn,scs,6044,5944,5944,1,1
+two anomalies,10,knn,scs,7077,6977,6977,0,1
+two anomalies,10,knn,scs-split,4040,4000,3940,1,0
+two anomalies,10,knn,scs-split,5075,5001,4975,0,1
+two anomalies,10,knn,scs-split,6044,6000,5944,1,1
+two anomalies,10,knn,scs-split,7077,6999,6977,0,1
+drift over 500,10,knn,flag,2387,2141,,,
+drift over 500,10,knn,scs,2349,2249,2249,1,0
+drift over 500,10,knn,scs-split,2349,2141,2249,1,0
+drift over 2000,10,knn,scs,3526,3426,3426,1,0
+drift over 2000,10,knn,scs-split,3526,2478,3426,1,0
+drift over 2000,10,knn,flag,,,,,
+no shift,11,iforest,flag,,,,,
+no shift,11,iforest,scs,,,,,
+no shift,11,iforest,scs-split,,,,,
+sudden,11,iforest,flag,2023,2000,,,
+sudden,11,iforest,scs,2049,1949,1949,1,0
+sudden,11,iforest,scs-split,2049,2000,1949,1,0
+sustained anomaly,11,iforest,flag,4031,3999,,,
+sustained anomaly,11,iforest,flag,5032,5002,,,
+sustained anomaly,11,iforest,scs,4048,3948,3948,1,0
+sustained anomaly,11,iforest,scs,5069,4969,4969,0,1
+sustained anomaly,11,iforest,scs-split,4048,3999,3948,1,0
+sustained anomaly,11,iforest,scs-split,5069,5002,4969,0,1
+two anomalies,11,iforest,flag,4031,3999,,,
+two anomalies,11,iforest,flag,5032,5002,,,
+two anomalies,11,iforest,flag,6031,6000,,,
+two anomalies,11,iforest,flag,7028,6999,,,
+two anomalies,11,iforest,scs,4048,3948,3948,1,0
+two anomalies,11,iforest,scs,5069,4969,4969,0,1
+two anomalies,11,iforest,scs,6053,5953,5953,1,1
+two anomalies,11,iforest,scs,7071,6971,6971,0,1
+two anomalies,11,iforest,scs-split,4048,3999,3948,1,0
+two anomalies,11,iforest,scs-split,5069,5002,4969,0,1
+two anomalies,11,iforest,scs-split,6053,6000,5953,1,1
+two anomalies,11,iforest,scs-split,7071,6999,6971,0,1
+drift over 500,11,iforest,flag,2410,2220,,,
+drift over 500,11,iforest,scs,2382,2282,2282,1,0
+drift over 500,11,iforest,scs-split,2382,2179,2282,1,0
+drift over 2000,11,iforest,scs,3523,3423,3423,1,0
+drift over 2000,11,iforest,scs-split,3523,2911,3423,1,0
+drift over 2000,11,iforest,flag,,,,,
+no shift,11,knn,flag,,,,,
+no shift,11,knn,scs,,,,,
+no shift,11,knn,scs-split,,,,,
+sudden,11,knn,flag,2021,2000,,,
+sudden,11,knn,scs,2048,1948,1948,1,0
+sudden,11,knn,scs-split,2048,2000,1948,1,0
+sustained anomaly,11,knn,flag,4030,3999,,,
+sustained anomaly,11,knn,flag,5042,5001,,,
+sustained anomaly,11,knn,scs,4044,3944,3944,1,0
+sustained anomaly,11,knn,scs,5080,4980,4980,0,1
+sustained anomaly,11,knn,scs-split,4044,3999,3944,1,0
+sustained anomaly,11,knn,scs-split,5080,5001,4980,0,1
+two anomalies,11,knn,flag,4030,3999,,,
+two anomalies,11,knn,flag,5042,5001,,,
+two anomalies,11,knn,flag,6031,6000,,,
+two anomalies,11,knn,flag,7031,6999,,,
+two anomalies,11,knn,scs,4044,3944,3944,1,0
+two anomalies,11,knn,scs,5080,4980,4980,0,1
+two anomalies,11,knn,scs,6049,5949,5949,1,1
+two anomalies,11,knn,scs,7074,6974,6974,0,1
+two anomalies,11,knn,scs-split,4044,3999,3944,1,0
+two anomalies,11,knn,scs-split,5080,5001,4980,0,1
+two anomalies,11,knn,scs-split,6049,6000,5949,1,1
+two anomalies,11,knn,scs-split,7074,6999,6974,0,1
+drift over 500,11,knn,flag,2410,2357,,,
+drift over 500,11,knn,scs,2397,2297,2297,1,0
+drift over 500,11,knn,scs-split,2397,2179,2297,1,0
+drift over 2000,11,knn,scs,3301,3201,3201,1,0
+drift over 2000,11,knn,scs-split,3301,2650,3201,1,0
+drift over 2000,11,knn,flag,,,,,
+no shift,12,iforest,flag,,,,,
+no shift,12,iforest,scs,,,,,
+no shift,12,iforest,scs-split,,,,,
+sudden,12,iforest,flag,2025,2000,,,
+sudden,12,iforest,scs,2043,1943,1943,1,0
+sudden,12,iforest,scs-split,2043,2000,1943,1,0
+sustained anomaly,12,iforest,flag,4028,4000,,,
+sustained anomaly,12,iforest,flag,5037,5003,,,
+sustained anomaly,12,iforest,scs,4046,3946,3946,1,0
+sustained anomaly,12,iforest,scs,5074,4974,4974,0,1
+sustained anomaly,12,iforest,scs-split,4046,4000,3946,1,0
+sustained anomaly,12,iforest,scs-split,5074,5003,4974,0,1
+two anomalies,12,iforest,flag,4028,4000,,,
+two anomalies,12,iforest,flag,5037,5003,,,
+two anomalies,12,iforest,flag,6026,6001,,,
+two anomalies,12,iforest,flag,7028,6996,,,
+two anomalies,12,iforest,scs,4046,3946,3946,1,0
+two anomalies,12,iforest,scs,5074,4974,4974,0,1
+two anomalies,12,iforest,scs,6046,5946,5946,1,1
+two anomalies,12,iforest,scs,7062,6962,6962,0,1
+two anomalies,12,iforest,scs-split,4046,4000,3946,1,0
+two anomalies,12,iforest,scs-split,5074,5003,4974,0,1
+two anomalies,12,iforest,scs-split,6046,6001,5946,1,1
+two anomalies,12,iforest,scs-split,7062,6996,6962,0,1
+drift over 500,12,iforest,flag,2350,2272,,,
+drift over 500,12,iforest,scs,2350,2250,2250,1,0
+drift over 500,12,iforest,scs-split,2350,2272,2250,1,0
+drift over 2000,12,iforest,scs,3288,3188,3188,1,0
+drift over 2000,12,iforest,scs-split,3288,2623,3188,1,0
+drift over 2000,12,iforest,flag,,,,,
+no shift,12,knn,flag,,,,,
+no shift,12,knn,scs,,,,,
+no shift,12,knn,scs-split,,,,,
+sudden,12,knn,flag,2025,2002,,,
+sudden,12,knn,scs,2041,1941,1941,1,0
+sudden,12,knn,scs-split,2041,2002,1941,1,0
+sustained anomaly,12,knn,flag,4027,4000,,,
+sustained anomaly,12,knn,flag,5044,5003,,,
+sustained anomaly,12,knn,scs,4043,3943,3943,1,0
+sustained anomaly,12,knn,scs,5087,4987,4987,0,1
+sustained anomaly,12,knn,scs-split,4043,4000,3943,1,0
+sustained anomaly,12,knn,scs-split,5087,5003,4987,0,1
+two anomalies,12,knn,flag,4027,4000,,,
+two anomalies,12,knn,flag,5044,5003,,,
+two anomalies,12,knn,flag,6027,6001,,,
+two anomalies,12,knn,flag,7033,6995,,,
+two anomalies,12,knn,scs,4043,3943,3943,1,0
+two anomalies,12,knn,scs,5087,4987,4987,0,1
+two anomalies,12,knn,scs,6041,5941,5941,1,1
+two anomalies,12,knn,scs,7072,6972,6972,0,1
+two anomalies,12,knn,scs-split,4043,4000,3943,1,0
+two anomalies,12,knn,scs-split,5087,5003,4987,0,1
+two anomalies,12,knn,scs-split,6041,6001,5941,1,1
+two anomalies,12,knn,scs-split,7072,6995,6972,0,1
+drift over 500,12,knn,flag,2371,2281,,,
+drift over 500,12,knn,scs,2357,2257,2257,1,0
+drift over 500,12,knn,scs-split,2357,2264,2257,1,0
+drift over 2000,12,knn,scs,3298,3198,3198,1,0
+drift over 2000,12,knn,scs-split,3298,2687,3198,1,0
+drift over 2000,12,knn,flag,,,,,
+no shift,13,iforest,flag,,,,,
+no shift,13,iforest,scs,,,,,
+no shift,13,iforest,scs-split,,,,,
+sudden,13,iforest,flag,2016,1992,,,
+sudden,13,iforest,scs,2044,1944,1944,1,0
+sudden,13,iforest,scs-split,2044,1992,1944,1,0
+sustained anomaly,13,iforest,flag,4030,4001,,,
+sustained anomaly,13,iforest,flag,5030,4983,,,
+sustained anomaly,13,iforest,scs,4053,3953,3953,1,0
+sustained anomaly,13,iforest,scs,5067,4967,4967,0,1
+sustained anomaly,13,iforest,scs-split,4053,4001,3953,1,0
+sustained anomaly,13,iforest,scs-split,5067,4983,4967,0,1
+two anomalies,13,iforest,flag,4030,4001,,,
+two anomalies,13,iforest,flag,5030,4983,,,
+two anomalies,13,iforest,flag,6032,5999,,,
+two anomalies,13,iforest,flag,7040,7005,,,
+two anomalies,13,iforest,scs,4053,3953,3953,1,0
+two anomalies,13,iforest,scs,5067,4967,4967,0,1
+two anomalies,13,iforest,scs,6057,5957,5957,1,1
+two anomalies,13,iforest,scs,7068,6968,6968,0,1
+two anomalies,13,iforest,scs-split,4053,4001,3953,1,0
+two anomalies,13,iforest,scs-split,5067,4983,4967,0,1
+two anomalies,13,iforest,scs-split,6057,5998,5957,1,1
+two anomalies,13,iforest,scs-split,7068,7005,6968,0,1
+drift over 500,13,iforest,flag,2503,2356,,,
+drift over 500,13,iforest,scs,2421,2321,2321,1,0
+drift over 500,13,iforest,scs-split,2421,2179,2321,1,0
+drift over 2000,13,iforest,scs,3454,3354,3354,1,0
+drift over 2000,13,iforest,scs-split,3454,2854,3354,1,0
+drift over 2000,13,iforest,flag,,,,,
+no shift,13,knn,flag,,,,,
+no shift,13,knn,scs,,,,,
+no shift,13,knn,scs-split,,,,,
+sudden,13,knn,flag,2017,1997,,,
+sudden,13,knn,scs,2040,1940,1940,1,0
+sudden,13,knn,scs-split,2040,1997,1940,1,0
+sustained anomaly,13,knn,flag,4023,4001,,,
+sustained anomaly,13,knn,flag,5033,4975,,,
+sustained anomaly,13,knn,scs,4048,3948,3948,1,0
+sustained anomaly,13,knn,scs,5070,4970,4970,0,1
+sustained anomaly,13,knn,scs-split,4048,4001,3948,1,0
+sustained anomaly,13,knn,scs-split,5070,4975,4970,0,1
+two anomalies,13,knn,flag,4023,4001,,,
+two anomalies,13,knn,flag,5033,4975,,,
+two anomalies,13,knn,flag,6027,5999,,,
+two anomalies,13,knn,flag,7041,7005,,,
+two anomalies,13,knn,scs,4048,3948,3948,1,0
+two anomalies,13,knn,scs,5070,4970,4970,0,1
+two anomalies,13,knn,scs,6037,5937,5937,1,1
+two anomalies,13,knn,scs,7071,6971,6971,0,1
+two anomalies,13,knn,scs-split,4048,4001,3948,1,0
+two anomalies,13,knn,scs-split,5070,4975,4970,0,1
+two anomalies,13,knn,scs-split,6037,5999,5937,1,1
+two anomalies,13,knn,scs-split,7071,7005,6971,0,1
+drift over 500,13,knn,flag,2490,2370,,,
+drift over 500,13,knn,scs,2407,2307,2307,1,0
+drift over 500,13,knn,scs-split,2407,2179,2307,1,0
+drift over 2000,13,knn,scs,3235,3135,3135,1,0
+drift over 2000,13,knn,scs-split,3235,2850,3135,1,0
+drift over 2000,13,knn,flag,,,,,
+no shift,14,iforest,flag,,,,,
+no shift,14,iforest,scs,,,,,
+no shift,14,iforest,scs-split,,,,,
+sudden,14,iforest,flag,2038,1999,,,
+sudden,14,iforest,scs,2050,1950,1950,1,0
+sudden,14,iforest,scs-split,2050,1999,1950,1,0
+sustained anomaly,14,iforest,flag,4026,4005,,,
+sustained anomaly,14,iforest,flag,5036,4999,,,
+sustained anomaly,14,iforest,scs,4043,3943,3943,1,0
+sustained anomaly,14,iforest,scs,5072,4972,4972,0,1
+sustained anomaly,14,iforest,scs-split,4043,4005,3943,1,0
+sustained anomaly,14,iforest,scs-split,5072,4999,4972,0,1
+two anomalies,14,iforest,flag,4026,4005,,,
+two anomalies,14,iforest,flag,5036,4999,,,
+two anomalies,14,iforest,flag,6020,6000,,,
+two anomalies,14,iforest,flag,7033,7002,,,
+two anomalies,14,iforest,scs,4043,3943,3943,1,0
+two anomalies,14,iforest,scs,5072,4972,4972,0,1
+two anomalies,14,iforest,scs,6040,5940,5940,1,1
+two anomalies,14,iforest,scs,7070,6970,6970,0,1
+two anomalies,14,iforest,scs-split,4043,4005,3943,1,0
+two anomalies,14,iforest,scs-split,5072,4999,4972,0,1
+two anomalies,14,iforest,scs-split,6040,6000,5940,1,1
+two anomalies,14,iforest,scs-split,7070,7002,6970,0,1
+drift over 500,14,iforest,flag,2483,2356,,,
+drift over 500,14,iforest,scs,2402,2302,2302,1,0
+drift over 500,14,iforest,scs-split,2402,2197,2302,1,0
+drift over 2000,14,iforest,scs,3218,3118,3118,1,0
+drift over 2000,14,iforest,scs-split,3218,2877,3118,1,0
+drift over 2000,14,iforest,flag,,,,,
+no shift,14,knn,flag,,,,,
+no shift,14,knn,scs,,,,,
+no shift,14,knn,scs-split,,,,,
+sudden,14,knn,flag,2031,2004,,,
+sudden,14,knn,scs,2038,1938,1938,1,0
+sudden,14,knn,scs-split,2038,2004,1938,1,0
+sustained anomaly,14,knn,flag,4022,4005,,,
+sustained anomaly,14,knn,flag,5039,4999,,,
+sustained anomaly,14,knn,scs,4039,3939,3939,1,0
+sustained anomaly,14,knn,scs,5075,4975,4975,0,1
+sustained anomaly,14,knn,scs-split,4039,4005,3939,1,0
+sustained anomaly,14,knn,scs-split,5075,4999,4975,0,1
+two anomalies,14,knn,flag,4022,4005,,,
+two anomalies,14,knn,flag,5039,4999,,,
+two anomalies,14,knn,flag,6018,6000,,,
+two anomalies,14,knn,flag,7038,7000,,,
+two anomalies,14,knn,scs,4039,3939,3939,1,0
+two anomalies,14,knn,scs,5075,4975,4975,0,1
+two anomalies,14,knn,scs,6036,5936,5936,1,1
+two anomalies,14,knn,scs,7076,6976,6976,0,1
+two anomalies,14,knn,scs-split,4039,4005,3939,1,0
+two anomalies,14,knn,scs-split,5075,4999,4975,0,1
+two anomalies,14,knn,scs-split,6036,6000,5936,1,1
+two anomalies,14,knn,scs-split,7076,7000,6976,0,1
+drift over 500,14,knn,flag,2398,2247,,,
+drift over 500,14,knn,scs,2377,2277,2277,1,0
+drift over 500,14,knn,scs-split,2377,2197,2277,1,0
+drift over 2000,14,knn,scs,3075,2975,2975,1,0
+drift over 2000,14,knn,scs-split,3075,2877,2975,1,0
+drift over 2000,14,knn,flag,,,,,
+no shift,15,iforest,flag,,,,,
+no shift,15,iforest,scs,,,,,
+no shift,15,iforest,scs-split,,,,,
+sudden,15,iforest,flag,2030,1999,,,
+sudden,15,iforest,scs,2058,1958,1958,1,0
+sudden,15,iforest,scs-split,2058,1999,1958,1,0
+sustained anomaly,15,iforest,flag,4032,3997,,,
+sustained anomaly,15,iforest,flag,5030,5003,,,
+sustained anomaly,15,iforest,scs,4058,3958,3958,1,0
+sustained anomaly,15,iforest,scs,5066,4966,4966,0,1
+sustained anomaly,15,iforest,scs-split,4058,3997,3958,1,0
+sustained anomaly,15,iforest,scs-split,5066,5003,4966,0,1
+two anomalies,15,iforest,flag,4032,3997,,,
+two anomalies,15,iforest,flag,5030,5003,,,
+two anomalies,15,iforest,flag,6030,6001,,,
+two anomalies,15,iforest,flag,7034,7000,,,
+two anomalies,15,iforest,scs,4058,3958,3958,1,0
+two anomalies,15,iforest,scs,5066,4966,4966,0,1
+two anomalies,15,iforest,scs,6041,5941,5941,1,1
+two anomalies,15,iforest,scs,7069,6969,6969,0,1
+two anomalies,15,iforest,scs-split,4058,3997,3958,1,0
+two anomalies,15,iforest,scs-split,5066,5003,4966,0,1
+two anomalies,15,iforest,scs-split,6041,6001,5941,1,1
+two anomalies,15,iforest,scs-split,7069,7000,6969,0,1
+drift over 500,15,iforest,flag,2356,2240,,,
+drift over 500,15,iforest,scs,2368,2268,2268,1,0
+drift over 500,15,iforest,scs-split,2368,2240,2268,1,0
+drift over 2000,15,iforest,scs,3392,3292,3292,1,0
+drift over 2000,15,iforest,scs-split,3392,2854,3292,1,0
+drift over 2000,15,iforest,flag,,,,,
+no shift,15,knn,flag,,,,,
+no shift,15,knn,scs,,,,,
+no shift,15,knn,scs-split,,,,,
+sudden,15,knn,flag,2031,2000,,,
+sudden,15,knn,scs,2056,1956,1956,1,0
+sudden,15,knn,scs-split,2056,2000,1956,1,0
+sustained anomaly,15,knn,flag,4024,3997,,,
+sustained anomaly,15,knn,flag,5037,5003,,,
+sustained anomaly,15,knn,scs,4053,3953,3953,1,0
+sustained anomaly,15,knn,scs,5072,4972,4972,0,1
+sustained anomaly,15,knn,scs-split,4053,3997,3953,1,0
+sustained anomaly,15,knn,scs-split,5072,5003,4972,0,1
+two anomalies,15,knn,flag,4024,3997,,,
+two anomalies,15,knn,flag,5037,5003,,,
+two anomalies,15,knn,flag,6030,5998,,,
+two anomalies,15,knn,flag,7040,7000,,,
+two anomalies,15,knn,scs,4053,3953,3953,1,0
+two anomalies,15,knn,scs,5072,4972,4972,0,1
+two anomalies,15,knn,scs,6041,5941,5941,1,1
+two anomalies,15,knn,scs,7083,6983,6983,0,1
+two anomalies,15,knn,scs-split,4053,3997,3953,1,0
+two anomalies,15,knn,scs-split,5072,5003,4972,0,1
+two anomalies,15,knn,scs-split,6041,6001,5941,1,1
+two anomalies,15,knn,scs-split,7083,7000,6983,0,1
+drift over 500,15,knn,flag,2349,2240,,,
+drift over 500,15,knn,scs,2366,2266,2266,1,0
+drift over 500,15,knn,scs-split,2366,2240,2266,1,0
+drift over 2000,15,knn,scs,3396,3296,3296,1,0
+drift over 2000,15,knn,scs-split,3396,2978,3296,1,0
+drift over 2000,15,knn,flag,,,,,
+no shift,16,iforest,flag,,,,,
+no shift,16,iforest,scs,,,,,
+no shift,16,iforest,scs-split,,,,,
+sudden,16,iforest,flag,2031,2000,,,
+sudden,16,iforest,scs,2060,1960,1960,1,0
+sudden,16,iforest,scs-split,2060,2000,1960,1,0
+sustained anomaly,16,iforest,flag,4025,4000,,,
+sustained anomaly,16,iforest,flag,5027,5000,,,
+sustained anomaly,16,iforest,scs,4042,3942,3942,1,0
+sustained anomaly,16,iforest,scs,5060,4960,4960,0,1
+sustained anomaly,16,iforest,scs-split,4042,4000,3942,1,0
+sustained anomaly,16,iforest,scs-split,5060,5000,4960,0,1
+two anomalies,16,iforest,flag,4025,4000,,,
+two anomalies,16,iforest,flag,5027,5000,,,
+two anomalies,16,iforest,flag,6026,6000,,,
+two anomalies,16,iforest,flag,7031,7000,,,
+two anomalies,16,iforest,scs,4042,3942,3942,1,0
+two anomalies,16,iforest,scs,5060,4960,4960,0,1
+two anomalies,16,iforest,scs,6040,5940,5940,1,1
+two anomalies,16,iforest,scs,7068,6968,6968,0,1
+two anomalies,16,iforest,scs-split,4042,4000,3942,1,0
+two anomalies,16,iforest,scs-split,5060,5000,4960,0,1
+two anomalies,16,iforest,scs-split,6040,6000,5940,1,1
+two anomalies,16,iforest,scs-split,7068,7000,6968,0,1
+drift over 500,16,iforest,flag,2274,2168,,,
+drift over 500,16,iforest,scs,2305,2205,2205,1,0
+drift over 500,16,iforest,scs-split,2305,2168,2205,1,0
+drift over 2000,16,iforest,flag,2931,2881,,,
+drift over 2000,16,iforest,scs,3288,3188,3188,1,0
+drift over 2000,16,iforest,scs-split,3288,2848,3188,1,0
+no shift,16,knn,flag,,,,,
+no shift,16,knn,scs,,,,,
+no shift,16,knn,scs-split,,,,,
+sudden,16,knn,flag,2038,2000,,,
+sudden,16,knn,scs,2054,1954,1954,1,0
+sudden,16,knn,scs-split,2054,2000,1954,1,0
+sustained anomaly,16,knn,flag,4028,4000,,,
+sustained anomaly,16,knn,flag,5031,5000,,,
+sustained anomaly,16,knn,scs,4042,3942,3942,1,0
+sustained anomaly,16,knn,scs,5072,4972,4972,0,1
+sustained anomaly,16,knn,scs-split,4042,4000,3942,1,0
+sustained anomaly,16,knn,scs-split,5072,4992,4972,0,1
+two anomalies,16,knn,flag,4028,4000,,,
+two anomalies,16,knn,flag,5031,5000,,,
+two anomalies,16,knn,flag,6026,6000,,,
+two anomalies,16,knn,flag,7035,7000,,,
+two anomalies,16,knn,scs,4042,3942,3942,1,0
+two anomalies,16,knn,scs,5072,4972,4972,0,1
+two anomalies,16,knn,scs,6042,5942,5942,1,1
+two anomalies,16,knn,scs,7076,6976,6976,0,1
+two anomalies,16,knn,scs-split,4042,4000,3942,1,0
+two anomalies,16,knn,scs-split,5072,4992,4972,0,1
+two anomalies,16,knn,scs-split,6042,6000,5942,1,1
+two anomalies,16,knn,scs-split,7076,7000,6976,0,1
+drift over 500,16,knn,flag,2461,2196,,,
+drift over 500,16,knn,scs,2323,2223,2223,1,0
+drift over 500,16,knn,scs-split,2323,2196,2223,1,0
+drift over 2000,16,knn,flag,2918,2908,,,
+drift over 2000,16,knn,scs,2945,2845,2845,1,0
+drift over 2000,16,knn,scs-split,2945,2881,2845,1,0
+no shift,17,iforest,flag,,,,,
+no shift,17,iforest,scs,,,,,
+no shift,17,iforest,scs-split,,,,,
+sudden,17,iforest,flag,2036,2003,,,
+sudden,17,iforest,scs,2047,1947,1947,1,0
+sudden,17,iforest,scs-split,2047,2003,1947,1,0
+sustained anomaly,17,iforest,flag,4028,4001,,,
+sustained anomaly,17,iforest,flag,5035,4996,,,
+sustained anomaly,17,iforest,scs,4048,3948,3948,1,0
+sustained anomaly,17,iforest,scs,5075,4975,4975,0,1
+sustained anomaly,17,iforest,scs-split,4048,4001,3948,1,0
+sustained anomaly,17,iforest,scs-split,5075,4996,4975,0,1
+two anomalies,17,iforest,flag,4028,4001,,,
+two anomalies,17,iforest,flag,5035,4996,,,
+two anomalies,17,iforest,flag,6024,6000,,,
+two anomalies,17,iforest,flag,7027,7001,,,
+two anomalies,17,iforest,scs,4048,3948,3948,1,0
+two anomalies,17,iforest,scs,5075,4975,4975,0,1
+two anomalies,17,iforest,scs,6042,5942,5942,1,1
+two anomalies,17,iforest,scs,7061,6961,6961,0,1
+two anomalies,17,iforest,scs-split,4048,4001,3948,1,0
+two anomalies,17,iforest,scs-split,5075,4996,4975,0,1
+two anomalies,17,iforest,scs-split,6042,6000,5942,1,1
+two anomalies,17,iforest,scs-split,7061,7000,6961,0,1
+drift over 500,17,iforest,flag,2525,2220,,,
+drift over 500,17,iforest,scs,2347,2247,2247,1,0
+drift over 500,17,iforest,scs-split,2347,2220,2247,1,0
+drift over 2000,17,iforest,scs,3336,3236,3236,1,0
+drift over 2000,17,iforest,scs-split,3336,2901,3236,1,0
+drift over 2000,17,iforest,flag,,,,,
+no shift,17,knn,flag,,,,,
+no shift,17,knn,scs,,,,,
+no shift,17,knn,scs-split,,,,,
+sudden,17,knn,flag,2036,2003,,,
+sudden,17,knn,scs,2045,1945,1945,1,0
+sudden,17,knn,scs-split,2045,2003,1945,1,0
+sustained anomaly,17,knn,flag,4026,4002,,,
+sustained anomaly,17,knn,flag,5036,4996,,,
+sustained anomaly,17,knn,scs,4035,3935,3935,1,0
+sustained anomaly,17,knn,scs,5076,4976,4976,0,1
+sustained anomaly,17,knn,scs-split,4035,4002,3935,1,0
+sustained anomaly,17,knn,scs-split,5076,4996,4976,0,1
+two anomalies,17,knn,flag,4026,4002,,,
+two anomalies,17,knn,flag,5036,4996,,,
+two anomalies,17,knn,flag,6020,6000,,,
+two anomalies,17,knn,flag,7031,7001,,,
+two anomalies,17,knn,scs,4035,3935,3935,1,0
+two anomalies,17,knn,scs,5076,4976,4976,0,1
+two anomalies,17,knn,scs,6041,5941,5941,1,1
+two anomalies,17,knn,scs,7074,6974,6974,0,1
+two anomalies,17,knn,scs-split,4035,4002,3935,1,0
+two anomalies,17,knn,scs-split,5076,4996,4976,0,1
+two anomalies,17,knn,scs-split,6041,6000,5941,1,1
+two anomalies,17,knn,scs-split,7074,7001,6974,0,1
+drift over 500,17,knn,flag,2471,2251,,,
+drift over 500,17,knn,scs,2332,2232,2232,1,0
+drift over 500,17,knn,scs-split,2332,2220,2232,1,0
+drift over 2000,17,knn,scs,3334,3234,3234,1,0
+drift over 2000,17,knn,scs-split,3334,2901,3234,1,0
+drift over 2000,17,knn,flag,,,,,
+no shift,18,iforest,flag,,,,,
+no shift,18,iforest,scs,,,,,
+no shift,18,iforest,scs-split,,,,,
+sudden,18,iforest,flag,2023,2000,,,
+sudden,18,iforest,scs,2050,1950,1950,1,0
+sudden,18,iforest,scs-split,2050,2000,1950,1,0
+sustained anomaly,18,iforest,flag,4027,4001,,,
+sustained anomaly,18,iforest,flag,5030,4999,,,
+sustained anomaly,18,iforest,scs,4045,3945,3945,1,0
+sustained anomaly,18,iforest,scs,5072,4972,4972,0,1
+sustained anomaly,18,iforest,scs-split,4045,4001,3945,1,0
+sustained anomaly,18,iforest,scs-split,5072,4999,4972,0,1
+two anomalies,18,iforest,flag,4027,4001,,,
+two anomalies,18,iforest,flag,5030,4999,,,
+two anomalies,18,iforest,flag,6032,6000,,,
+two anomalies,18,iforest,flag,7026,6998,,,
+two anomalies,18,iforest,scs,4045,3945,3945,1,0
+two anomalies,18,iforest,scs,5072,4972,4972,0,1
+two anomalies,18,iforest,scs,6054,5954,5954,1,1
+two anomalies,18,iforest,scs,7058,6958,6958,0,1
+two anomalies,18,iforest,scs-split,4045,4001,3945,1,0
+two anomalies,18,iforest,scs-split,5072,4999,4972,0,1
+two anomalies,18,iforest,scs-split,6054,6000,5954,1,1
+two anomalies,18,iforest,scs-split,7058,6998,6958,0,1
+drift over 500,18,iforest,flag,2303,2217,,,
+drift over 500,18,iforest,scs,2317,2217,2217,1,0
+drift over 500,18,iforest,scs-split,2317,2217,2217,1,0
+drift over 2000,18,iforest,scs,3246,3146,3146,1,0
+drift over 2000,18,iforest,scs-split,3246,2707,3146,1,0
+drift over 2000,18,iforest,flag,,,,,
+no shift,18,knn,flag,,,,,
+no shift,18,knn,scs,,,,,
+no shift,18,knn,scs-split,,,,,
+sudden,18,knn,flag,2023,2000,,,
+sudden,18,knn,scs,2040,1940,1940,1,0
+sudden,18,knn,scs-split,2040,2000,1940,1,0
+sustained anomaly,18,knn,flag,4034,4001,,,
+sustained anomaly,18,knn,flag,5037,4999,,,
+sustained anomaly,18,knn,scs,4046,3946,3946,1,0
+sustained anomaly,18,knn,scs,5079,4979,4979,0,1
+sustained anomaly,18,knn,scs-split,4046,4001,3946,1,0
+sustained anomaly,18,knn,scs-split,5079,4999,4979,0,1
+two anomalies,18,knn,flag,4034,4001,,,
+two anomalies,18,knn,flag,5037,4999,,,
+two anomalies,18,knn,flag,6031,6000,,,
+two anomalies,18,knn,flag,7035,6998,,,
+two anomalies,18,knn,scs,4046,3946,3946,1,0
+two anomalies,18,knn,scs,5079,4979,4979,0,1
+two anomalies,18,knn,scs,6052,5952,5952,1,1
+two anomalies,18,knn,scs,7066,6966,6966,0,1
+two anomalies,18,knn,scs-split,4046,4001,3946,1,0
+two anomalies,18,knn,scs-split,5079,4999,4979,0,1
+two anomalies,18,knn,scs-split,6052,6000,5952,1,1
+two anomalies,18,knn,scs-split,7066,6998,6966,0,1
+drift over 500,18,knn,flag,2303,2273,,,
+drift over 500,18,knn,scs,2351,2251,2251,1,0
+drift over 500,18,knn,scs-split,2351,2257,2251,1,0
+drift over 2000,18,knn,scs,3258,3158,3158,1,0
+drift over 2000,18,knn,scs-split,3258,2707,3158,1,0
+drift over 2000,18,knn,flag,,,,,
+no shift,19,iforest,flag,,,,,
+no shift,19,iforest,scs,,,,,
+no shift,19,iforest,scs-split,,,,,
+sudden,19,iforest,flag,2030,2000,,,
+sudden,19,iforest,scs,2045,1945,1945,1,0
+sudden,19,iforest,scs-split,2045,2005,1945,1,0
+sustained anomaly,19,iforest,flag,4029,4000,,,
+sustained anomaly,19,iforest,flag,5031,5000,,,
+sustained anomaly,19,iforest,scs,4051,3951,3951,1,0
+sustained anomaly,19,iforest,scs,5057,4957,4957,0,1
+sustained anomaly,19,iforest,scs-split,4051,4000,3951,1,0
+sustained anomaly,19,iforest,scs-split,5057,5000,4957,0,1
+two anomalies,19,iforest,flag,4029,4000,,,
+two anomalies,19,iforest,flag,5031,5000,,,
+two anomalies,19,iforest,flag,6028,6002,,,
+two anomalies,19,iforest,flag,7035,6999,,,
+two anomalies,19,iforest,scs,4051,3951,3951,1,0
+two anomalies,19,iforest,scs,5057,4957,4957,0,1
+two anomalies,19,iforest,scs,6046,5946,5946,1,1
+two anomalies,19,iforest,scs,7072,6972,6972,0,1
+two anomalies,19,iforest,scs-split,4051,4000,3951,1,0
+two anomalies,19,iforest,scs-split,5057,5000,4957,0,1
+two anomalies,19,iforest,scs-split,6046,6002,5946,1,1
+two anomalies,19,iforest,scs-split,7072,6999,6972,0,1
+drift over 500,19,iforest,flag,2576,2210,,,
+drift over 500,19,iforest,scs,2313,2213,2213,1,0
+drift over 500,19,iforest,scs-split,2313,2210,2213,1,0
+drift over 2000,19,iforest,scs,3150,3050,3050,1,0
+drift over 2000,19,iforest,scs-split,3150,2708,3050,1,0
+drift over 2000,19,iforest,flag,,,,,
+no shift,19,knn,flag,,,,,
+no shift,19,knn,scs,,,,,
+no shift,19,knn,scs-split,,,,,
+sudden,19,knn,flag,2024,2000,,,
+sudden,19,knn,scs,2038,1938,1938,1,0
+sudden,19,knn,scs-split,2038,2000,1938,1,0
+sustained anomaly,19,knn,flag,4025,4000,,,
+sustained anomaly,19,knn,flag,5037,5000,,,
+sustained anomaly,19,knn,scs,4042,3942,3942,1,0
+sustained anomaly,19,knn,scs,5086,4986,4986,0,1
+sustained anomaly,19,knn,scs-split,4042,4000,3942,1,0
+sustained anomaly,19,knn,scs-split,5086,5000,4986,0,1
+two anomalies,19,knn,flag,4025,4000,,,
+two anomalies,19,knn,flag,5037,5000,,,
+two anomalies,19,knn,flag,6026,6002,,,
+two anomalies,19,knn,flag,7035,6999,,,
+two anomalies,19,knn,scs,4042,3942,3942,1,0
+two anomalies,19,knn,scs,5086,4986,4986,0,1
+two anomalies,19,knn,scs,6046,5946,5946,1,1
+two anomalies,19,knn,scs,7081,6981,6981,0,1
+two anomalies,19,knn,scs-split,4042,4000,3942,1,0
+two anomalies,19,knn,scs-split,5086,5000,4986,0,1
+two anomalies,19,knn,scs-split,6046,6003,5946,1,1
+two anomalies,19,knn,scs-split,7081,6999,6981,0,1
+drift over 500,19,knn,flag,2512,2297,,,
+drift over 500,19,knn,scs,2370,2270,2270,1,0
+drift over 500,19,knn,scs-split,2370,2208,2270,1,0
+drift over 2000,19,knn,scs,3470,3370,3370,1,0
+drift over 2000,19,knn,scs-split,3470,2826,3370,1,0
+drift over 2000,19,knn,flag,,,,,
+no shift,20,iforest,flag,,,,,
+no shift,20,iforest,scs,,,,,
+no shift,20,iforest,scs-split,,,,,
+sudden,20,iforest,flag,2035,2000,,,
+sudden,20,iforest,scs,2057,1957,1957,1,0
+sudden,20,iforest,scs-split,2057,2000,1957,1,0
+sustained anomaly,20,iforest,flag,4032,4000,,,
+sustained anomaly,20,iforest,flag,5029,5000,,,
+sustained anomaly,20,iforest,scs,4045,3945,3945,1,0
+sustained anomaly,20,iforest,scs,5062,4962,4962,0,1
+sustained anomaly,20,iforest,scs-split,4045,4002,3945,1,0
+sustained anomaly,20,iforest,scs-split,5062,5000,4962,0,1
+two anomalies,20,iforest,flag,4032,4000,,,
+two anomalies,20,iforest,flag,5029,5000,,,
+two anomalies,20,iforest,flag,6029,6003,,,
+two anomalies,20,iforest,flag,7035,7001,,,
+two anomalies,20,iforest,scs,4045,3945,3945,1,0
+two anomalies,20,iforest,scs,5062,4962,4962,0,1
+two anomalies,20,iforest,scs,6045,5945,5945,1,1
+two anomalies,20,iforest,scs,7067,6967,6967,0,1
+two anomalies,20,iforest,scs-split,4045,4002,3945,1,0
+two anomalies,20,iforest,scs-split,5062,5000,4962,0,1
+two anomalies,20,iforest,scs-split,6045,6003,5945,1,1
+two anomalies,20,iforest,scs-split,7067,7001,6967,0,1
+drift over 500,20,iforest,flag,2425,2281,,,
+drift over 500,20,iforest,scs,2362,2262,2262,1,0
+drift over 500,20,iforest,scs-split,2362,2280,2262,1,0
+drift over 2000,20,iforest,scs,3436,3336,3336,1,0
+drift over 2000,20,iforest,scs-split,3436,2795,3336,1,0
+drift over 2000,20,iforest,flag,,,,,
+no shift,20,knn,flag,,,,,
+no shift,20,knn,scs,,,,,
+no shift,20,knn,scs-split,,,,,
+sudden,20,knn,flag,2037,2000,,,
+sudden,20,knn,scs,2058,1958,1958,1,0
+sudden,20,knn,scs-split,2058,2000,1958,1,0
+sustained anomaly,20,knn,flag,4033,4002,,,
+sustained anomaly,20,knn,flag,5030,5000,,,
+sustained anomaly,20,knn,scs,4043,3943,3943,1,0
+sustained anomaly,20,knn,scs,5070,4970,4970,0,1
+sustained anomaly,20,knn,scs-split,4043,4002,3943,1,0
+sustained anomaly,20,knn,scs-split,5070,5000,4970,0,1
+two anomalies,20,knn,flag,4033,4002,,,
+two anomalies,20,knn,flag,5030,5000,,,
+two anomalies,20,knn,flag,6026,6003,,,
+two anomalies,20,knn,flag,7038,7000,,,
+two anomalies,20,knn,scs,4043,3943,3943,1,0
+two anomalies,20,knn,scs,5070,4970,4970,0,1
+two anomalies,20,knn,scs,6044,5944,5944,1,1
+two anomalies,20,knn,scs,7075,6975,6975,0,1
+two anomalies,20,knn,scs-split,4043,4002,3943,1,0
+two anomalies,20,knn,scs-split,5070,5000,4970,0,1
+two anomalies,20,knn,scs-split,6044,6003,5944,1,1
+two anomalies,20,knn,scs-split,7075,7000,6975,0,1
+drift over 500,20,knn,flag,2408,2280,,,
+drift over 500,20,knn,scs,2376,2276,2276,1,0
+drift over 500,20,knn,scs-split,2376,2280,2276,1,0
+drift over 2000,20,knn,scs,3412,3312,3312,1,0
+drift over 2000,20,knn,scs-split,3412,2795,3312,1,0
+drift over 2000,20,knn,flag,,,,,
+no shift,21,iforest,flag,,,,,
+no shift,21,iforest,scs,,,,,
+no shift,21,iforest,scs-split,,,,,
+sudden,21,iforest,flag,2027,2000,,,
+sudden,21,iforest,scs,2053,1953,1953,1,0
+sudden,21,iforest,scs-split,2053,2000,1953,1,0
+sustained anomaly,21,iforest,flag,4026,3997,,,
+sustained anomaly,21,iforest,flag,5034,4998,,,
+sustained anomaly,21,iforest,scs,4044,3944,3944,1,0
+sustained anomaly,21,iforest,scs,5075,4975,4975,0,1
+sustained anomaly,21,iforest,scs-split,4044,3997,3944,1,0
+sustained anomaly,21,iforest,scs-split,5075,4998,4975,0,1
+two anomalies,21,iforest,flag,4026,3997,,,
+two anomalies,21,iforest,flag,5034,4998,,,
+two anomalies,21,iforest,flag,6027,6000,,,
+two anomalies,21,iforest,flag,7036,7000,,,
+two anomalies,21,iforest,scs,4044,3944,3944,1,0
+two anomalies,21,iforest,scs,5075,4975,4975,0,1
+two anomalies,21,iforest,scs,6051,5951,5951,1,1
+two anomalies,21,iforest,scs,7073,6973,6973,0,1
+two anomalies,21,iforest,scs-split,4044,3997,3944,1,0
+two anomalies,21,iforest,scs-split,5075,4998,4975,0,1
+two anomalies,21,iforest,scs-split,6051,6000,5951,1,1
+two anomalies,21,iforest,scs-split,7073,7000,6973,0,1
+drift over 500,21,iforest,flag,2517,2319,,,
+drift over 500,21,iforest,scs,2358,2258,2258,1,0
+drift over 500,21,iforest,scs-split,2358,2133,2258,1,0
+drift over 2000,21,iforest,flag,3474,3432,,,
+drift over 2000,21,iforest,scs,3448,3348,3348,1,0
+drift over 2000,21,iforest,scs-split,3448,3052,3348,1,0
+no shift,21,knn,flag,3474,3432,,,
+no shift,21,knn,scs,,,,,
+no shift,21,knn,scs-split,,,,,
+sudden,21,knn,flag,2026,2002,,,
+sudden,21,knn,scs,2044,1944,1944,1,0
+sudden,21,knn,scs-split,2044,2000,1944,1,0
+sustained anomaly,21,knn,flag,3474,3432,,,
+sustained anomaly,21,knn,flag,4027,3997,,,
+sustained anomaly,21,knn,flag,5034,4998,,,
+sustained anomaly,21,knn,scs,4041,3941,3941,1,0
+sustained anomaly,21,knn,scs,5075,4975,4975,0,1
+sustained anomaly,21,knn,scs-split,4041,3997,3941,1,0
+sustained anomaly,21,knn,scs-split,5075,4998,4975,0,1
+two anomalies,21,knn,flag,3474,3432,,,
+two anomalies,21,knn,flag,4027,3997,,,
+two anomalies,21,knn,flag,5034,4998,,,
+two anomalies,21,knn,flag,6024,6000,,,
+two anomalies,21,knn,flag,7039,7000,,,
+two anomalies,21,knn,scs,4041,3941,3941,1,0
+two anomalies,21,knn,scs,5075,4975,4975,0,1
+two anomalies,21,knn,scs,6049,5949,5949,1,1
+two anomalies,21,knn,scs,7080,6980,6980,0,1
+two anomalies,21,knn,scs-split,4041,3997,3941,1,0
+two anomalies,21,knn,scs-split,5075,4998,4975,0,1
+two anomalies,21,knn,scs-split,6049,6000,5949,1,1
+two anomalies,21,knn,scs-split,7080,7000,6980,0,1
+drift over 500,21,knn,flag,2495,2319,,,
+drift over 500,21,knn,scs,2356,2256,2256,1,0
+drift over 500,21,knn,scs-split,2356,2159,2256,1,0
+drift over 2000,21,knn,flag,3468,3432,,,
+drift over 2000,21,knn,scs,3264,3164,3164,1,0
+drift over 2000,21,knn,scs-split,3264,2970,3164,1,0
+no shift,22,iforest,flag,,,,,
+no shift,22,iforest,scs,,,,,
+no shift,22,iforest,scs-split,,,,,
+sudden,22,iforest,flag,2028,2000,,,
+sudden,22,iforest,scs,2041,1941,1941,1,0
+sudden,22,iforest,scs-split,2041,2000,1941,1,0
+sustained anomaly,22,iforest,flag,4024,4000,,,
+sustained anomaly,22,iforest,flag,5029,5004,,,
+sustained anomaly,22,iforest,scs,4049,3949,3949,1,0
+sustained anomaly,22,iforest,scs,5063,4963,4963,0,1
+sustained anomaly,22,iforest,scs-split,4049,4000,3949,1,0
+sustained anomaly,22,iforest,scs-split,5063,5004,4963,0,1
+two anomalies,22,iforest,flag,4024,4000,,,
+two anomalies,22,iforest,flag,5029,5004,,,
+two anomalies,22,iforest,flag,6039,6000,,,
+two anomalies,22,iforest,flag,7040,7000,,,
+two anomalies,22,iforest,scs,4049,3949,3949,1,0
+two anomalies,22,iforest,scs,5063,4963,4963,0,1
+two anomalies,22,iforest,scs,6050,5950,5950,1,1
+two anomalies,22,iforest,scs,7072,6972,6972,0,1
+two anomalies,22,iforest,scs-split,4049,4000,3949,1,0
+two anomalies,22,iforest,scs-split,5063,5004,4963,0,1
+two anomalies,22,iforest,scs-split,6050,6000,5950,1,1
+two anomalies,22,iforest,scs-split,7072,7000,6972,0,1
+drift over 500,22,iforest,flag,2431,2306,,,
+drift over 500,22,iforest,scs,2396,2296,2296,1,0
+drift over 500,22,iforest,scs-split,2396,2179,2296,1,0
+drift over 2000,22,iforest,scs,3340,3240,3240,1,0
+drift over 2000,22,iforest,scs-split,3340,2708,3240,1,0
+drift over 2000,22,iforest,flag,,,,,
+no shift,22,knn,flag,,,,,
+no shift,22,knn,scs,,,,,
+no shift,22,knn,scs-split,,,,,
+sudden,22,knn,flag,2028,2000,,,
+sudden,22,knn,scs,2038,1938,1938,1,0
+sudden,22,knn,scs-split,2038,2000,1938,1,0
+sustained anomaly,22,knn,flag,4029,4000,,,
+sustained anomaly,22,knn,flag,5035,5004,,,
+sustained anomaly,22,knn,scs,4048,3948,3948,1,0
+sustained anomaly,22,knn,scs,5070,4970,4970,0,1
+sustained anomaly,22,knn,scs-split,4048,4000,3948,1,0
+sustained anomaly,22,knn,scs-split,5070,5004,4970,0,1
+two anomalies,22,knn,flag,4029,4000,,,
+two anomalies,22,knn,flag,5035,5004,,,
+two anomalies,22,knn,flag,6039,6000,,,
+two anomalies,22,knn,flag,7047,7000,,,
+two anomalies,22,knn,scs,4048,3948,3948,1,0
+two anomalies,22,knn,scs,5070,4970,4970,0,1
+two anomalies,22,knn,scs,6050,5950,5950,1,1
+two anomalies,22,knn,scs,7079,6979,6979,0,1
+two anomalies,22,knn,scs-split,4048,4000,3948,1,0
+two anomalies,22,knn,scs-split,5070,5004,4970,0,1
+two anomalies,22,knn,scs-split,6050,6000,5950,1,1
+two anomalies,22,knn,scs-split,7079,7000,6979,0,1
+drift over 500,22,knn,flag,2512,2381,,,
+drift over 500,22,knn,scs,2391,2291,2291,1,0
+drift over 500,22,knn,scs-split,2391,2213,2291,1,0
+drift over 2000,22,knn,scs,3361,3261,3261,1,0
+drift over 2000,22,knn,scs-split,3361,2708,3261,1,0
+drift over 2000,22,knn,flag,,,,,
+no shift,23,iforest,flag,,,,,
+no shift,23,iforest,scs,,,,,
+no shift,23,iforest,scs-split,,,,,
+sudden,23,iforest,flag,2026,2000,,,
+sudden,23,iforest,scs,2042,1942,1942,1,0
+sudden,23,iforest,scs-split,2042,2000,1942,1,0
+sustained anomaly,23,iforest,flag,4034,4003,,,
+sustained anomaly,23,iforest,flag,5022,4990,,,
+sustained anomaly,23,iforest,scs,4040,3940,3940,1,0
+sustained anomaly,23,iforest,scs,5058,4958,4958,0,1
+sustained anomaly,23,iforest,scs-split,4040,4003,3940,1,0
+sustained anomaly,23,iforest,scs-split,5058,4990,4958,0,1
+two anomalies,23,iforest,flag,4034,4003,,,
+two anomalies,23,iforest,flag,5022,4990,,,
+two anomalies,23,iforest,flag,6025,6002,,,
+two anomalies,23,iforest,flag,7031,7001,,,
+two anomalies,23,iforest,scs,4040,3940,3940,1,0
+two anomalies,23,iforest,scs,5058,4958,4958,0,1
+two anomalies,23,iforest,scs,6042,5942,5942,1,1
+two anomalies,23,iforest,scs,7064,6964,6964,0,1
+two anomalies,23,iforest,scs-split,4040,4003,3940,1,0
+two anomalies,23,iforest,scs-split,5058,4990,4958,0,1
+two anomalies,23,iforest,scs-split,6042,6002,5942,1,1
+two anomalies,23,iforest,scs-split,7064,7001,6964,0,1
+drift over 500,23,iforest,flag,2373,2259,,,
+drift over 500,23,iforest,scs,2340,2240,2240,1,0
+drift over 500,23,iforest,scs-split,2340,2259,2240,1,0
+drift over 2000,23,iforest,scs,3337,3237,3237,1,0
+drift over 2000,23,iforest,scs-split,3337,2642,3237,1,0
+drift over 2000,23,iforest,flag,,,,,
+no shift,23,knn,flag,,,,,
+no shift,23,knn,scs,,,,,
+no shift,23,knn,scs-split,,,,,
+sudden,23,knn,flag,2020,2000,,,
+sudden,23,knn,scs,2037,1937,1937,1,0
+sudden,23,knn,scs-split,2037,2000,1937,1,0
+sustained anomaly,23,knn,flag,4034,4000,,,
+sustained anomaly,23,knn,flag,5027,4990,,,
+sustained anomaly,23,knn,scs,4039,3939,3939,1,0
+sustained anomaly,23,knn,scs,5060,4960,4960,0,1
+sustained anomaly,23,knn,scs-split,4039,4000,3939,1,0
+sustained anomaly,23,knn,scs-split,5060,4990,4960,0,1
+two anomalies,23,knn,flag,4034,4000,,,
+two anomalies,23,knn,flag,5027,4990,,,
+two anomalies,23,knn,flag,6022,6003,,,
+two anomalies,23,knn,flag,7034,7001,,,
+two anomalies,23,knn,scs,4039,3939,3939,1,0
+two anomalies,23,knn,scs,5060,4960,4960,0,1
+two anomalies,23,knn,scs,6036,5936,5936,1,1
+two anomalies,23,knn,scs,7070,6970,6970,0,1
+two anomalies,23,knn,scs-split,4039,4000,3939,1,0
+two anomalies,23,knn,scs-split,5060,4990,4960,0,1
+two anomalies,23,knn,scs-split,6036,5999,5936,1,1
+two anomalies,23,knn,scs-split,7070,7001,6970,0,1
+drift over 500,23,knn,flag,2363,2259,,,
+drift over 500,23,knn,scs,2348,2248,2248,1,0
+drift over 500,23,knn,scs-split,2348,2259,2248,1,0
+drift over 2000,23,knn,scs,3338,3238,3238,1,0
+drift over 2000,23,knn,scs-split,3338,2642,3238,1,0
+drift over 2000,23,knn,flag,,,,,
+no shift,24,iforest,flag,,,,,
+no shift,24,iforest,scs,,,,,
+no shift,24,iforest,scs-split,,,,,
+sudden,24,iforest,flag,2024,2000,,,
+sudden,24,iforest,scs,2043,1943,1943,1,0
+sudden,24,iforest,scs-split,2043,2000,1943,1,0
+sustained anomaly,24,iforest,flag,4031,4000,,,
+sustained anomaly,24,iforest,flag,5032,5001,,,
+sustained anomaly,24,iforest,scs,4047,3947,3947,1,0
+sustained anomaly,24,iforest,scs,5070,4970,4970,0,1
+sustained anomaly,24,iforest,scs-split,4047,4000,3947,1,0
+sustained anomaly,24,iforest,scs-split,5070,5001,4970,0,1
+two anomalies,24,iforest,flag,4031,4000,,,
+two anomalies,24,iforest,flag,5032,5001,,,
+two anomalies,24,iforest,flag,6024,5996,,,
+two anomalies,24,iforest,flag,7022,7000,,,
+two anomalies,24,iforest,scs,4047,3947,3947,1,0
+two anomalies,24,iforest,scs,5070,4970,4970,0,1
+two anomalies,24,iforest,scs,6047,5947,5947,1,1
+two anomalies,24,iforest,scs,7063,6963,6963,0,1
+two anomalies,24,iforest,scs-split,4047,4000,3947,1,0
+two anomalies,24,iforest,scs-split,5070,5001,4970,0,1
+two anomalies,24,iforest,scs-split,6047,5996,5947,1,1
+two anomalies,24,iforest,scs-split,7063,7000,6963,0,1
+drift over 500,24,iforest,flag,2469,2233,,,
+drift over 500,24,iforest,scs,2389,2289,2289,1,0
+drift over 500,24,iforest,scs-split,2389,2135,2289,1,0
+drift over 2000,24,iforest,scs,3334,3234,3234,1,0
+drift over 2000,24,iforest,scs-split,3334,2816,3234,1,0
+drift over 2000,24,iforest,flag,,,,,
+no shift,24,knn,flag,,,,,
+no shift,24,knn,scs,,,,,
+no shift,24,knn,scs-split,,,,,
+sudden,24,knn,flag,2022,1992,,,
+sudden,24,knn,scs,2038,1938,1938,1,0
+sudden,24,knn,scs-split,2038,1999,1938,1,0
+sustained anomaly,24,knn,flag,4030,4000,,,
+sustained anomaly,24,knn,flag,5037,5000,,,
+sustained anomaly,24,knn,scs,4044,3944,3944,1,0
+sustained anomaly,24,knn,scs,5081,4981,4981,0,1
+sustained anomaly,24,knn,scs-split,4044,4000,3944,1,0
+sustained anomaly,24,knn,scs-split,5081,5000,4981,0,1
+two anomalies,24,knn,flag,4030,4000,,,
+two anomalies,24,knn,flag,5037,5000,,,
+two anomalies,24,knn,flag,6020,5996,,,
+two anomalies,24,knn,flag,7030,7000,,,
+two anomalies,24,knn,scs,4044,3944,3944,1,0
+two anomalies,24,knn,scs,5081,4981,4981,0,1
+two anomalies,24,knn,scs,6046,5946,5946,1,1
+two anomalies,24,knn,scs,7072,6972,6972,0,1
+two anomalies,24,knn,scs-split,4044,4000,3944,1,0
+two anomalies,24,knn,scs-split,5081,5000,4981,0,1
+two anomalies,24,knn,scs-split,6046,5996,5946,1,1
+two anomalies,24,knn,scs-split,7072,7000,6972,0,1
+drift over 500,24,knn,flag,2469,2233,,,
+drift over 500,24,knn,scs,2333,2233,2233,1,0
+drift over 500,24,knn,scs-split,2333,2104,2233,1,0
+drift over 2000,24,knn,scs,3323,3223,3223,1,0
+drift over 2000,24,knn,scs-split,3323,2822,3223,1,0
+drift over 2000,24,knn,flag,,,,,
+no shift,25,iforest,flag,,,,,
+no shift,25,iforest,scs,,,,,
+no shift,25,iforest,scs-split,,,,,
+sudden,25,iforest,flag,2026,1999,,,
+sudden,25,iforest,scs,2048,1948,1948,1,0
+sudden,25,iforest,scs-split,2048,1999,1948,1,0
+sustained anomaly,25,iforest,flag,4031,3994,,,
+sustained anomaly,25,iforest,flag,5039,5007,,,
+sustained anomaly,25,iforest,scs,4054,3954,3954,1,0
+sustained anomaly,25,iforest,scs,5081,4981,4981,0,1
+sustained anomaly,25,iforest,scs-split,4054,3994,3954,1,0
+sustained anomaly,25,iforest,scs-split,5081,5000,4981,0,1
+two anomalies,25,iforest,flag,4031,3994,,,
+two anomalies,25,iforest,flag,5039,5007,,,
+two anomalies,25,iforest,flag,6035,6002,,,
+two anomalies,25,iforest,flag,7033,7000,,,
+two anomalies,25,iforest,scs,4054,3954,3954,1,0
+two anomalies,25,iforest,scs,5081,4981,4981,0,1
+two anomalies,25,iforest,scs,6054,5954,5954,1,1
+two anomalies,25,iforest,scs,7059,6959,6959,0,1
+two anomalies,25,iforest,scs-split,4054,3994,3954,1,0
+two anomalies,25,iforest,scs-split,5081,5000,4981,0,1
+two anomalies,25,iforest,scs-split,6054,6002,5954,1,1
+two anomalies,25,iforest,scs-split,7059,7000,6959,0,1
+drift over 500,25,iforest,flag,2262,2223,,,
+drift over 500,25,iforest,scs,2301,2201,2201,1,0
+drift over 500,25,iforest,scs-split,2301,2223,2201,1,0
+drift over 2000,25,iforest,scs,3444,3344,3344,1,0
+drift over 2000,25,iforest,scs-split,3444,2650,3344,1,0
+drift over 2000,25,iforest,flag,,,,,
+no shift,25,knn,flag,,,,,
+no shift,25,knn,scs,,,,,
+no shift,25,knn,scs-split,,,,,
+sudden,25,knn,flag,2025,2000,,,
+sudden,25,knn,scs,2037,1937,1937,1,0
+sudden,25,knn,scs-split,2037,2000,1937,1,0
+sustained anomaly,25,knn,flag,4020,4000,,,
+sustained anomaly,25,knn,flag,5047,5007,,,
+sustained anomaly,25,knn,scs,4042,3942,3942,1,0
+sustained anomaly,25,knn,scs,5088,4988,4988,0,1
+sustained anomaly,25,knn,scs-split,4042,4000,3942,1,0
+sustained anomaly,25,knn,scs-split,5088,5007,4988,0,1
+two anomalies,25,knn,flag,4020,4000,,,
+two anomalies,25,knn,flag,5047,5007,,,
+two anomalies,25,knn,flag,6030,6002,,,
+two anomalies,25,knn,flag,7033,7000,,,
+two anomalies,25,knn,scs,4042,3942,3942,1,0
+two anomalies,25,knn,scs,5088,4988,4988,0,1
+two anomalies,25,knn,scs,6047,5947,5947,1,1
+two anomalies,25,knn,scs,7064,6964,6964,0,1
+two anomalies,25,knn,scs-split,4042,4000,3942,1,0
+two anomalies,25,knn,scs-split,5088,5007,4988,0,1
+two anomalies,25,knn,scs-split,6047,6002,5947,1,1
+two anomalies,25,knn,scs-split,7064,7000,6964,0,1
+drift over 500,25,knn,flag,2246,2231,,,
+drift over 500,25,knn,flag,2697,2427,,,
+drift over 500,25,knn,scs,2296,2196,2196,1,0
+drift over 500,25,knn,scs-split,2296,2212,2196,1,0
+drift over 2000,25,knn,scs,3457,3357,3357,1,0
+drift over 2000,25,knn,scs-split,3457,2648,3357,1,0
+drift over 2000,25,knn,flag,,,,,
+no shift,26,iforest,flag,,,,,
+no shift,26,iforest,scs,,,,,
+no shift,26,iforest,scs-split,,,,,
+sudden,26,iforest,flag,2026,2001,,,
+sudden,26,iforest,scs,2036,1936,1936,1,0
+sudden,26,iforest,scs-split,2036,2001,1936,1,0
+sustained anomaly,26,iforest,flag,4034,3997,,,
+sustained anomaly,26,iforest,flag,5033,5000,,,
+sustained anomaly,26,iforest,scs,4049,3949,3949,1,0
+sustained anomaly,26,iforest,scs,5068,4968,4968,0,1
+sustained anomaly,26,iforest,scs-split,4049,3997,3949,1,0
+sustained anomaly,26,iforest,scs-split,5068,5000,4968,0,1
+two anomalies,26,iforest,flag,4034,3997,,,
+two anomalies,26,iforest,flag,5033,5000,,,
+two anomalies,26,iforest,flag,6035,6009,,,
+two anomalies,26,iforest,flag,7036,7004,,,
+two anomalies,26,iforest,scs,4049,3949,3949,1,0
+two anomalies,26,iforest,scs,5068,4968,4968,0,1
+two anomalies,26,iforest,scs,6053,5953,5953,1,1
+two anomalies,26,iforest,scs,7079,6979,6979,0,1
+two anomalies,26,iforest,scs-split,4049,3997,3949,1,0
+two anomalies,26,iforest,scs-split,5068,5000,4968,0,1
+two anomalies,26,iforest,scs-split,6053,6009,5953,1,1
+two anomalies,26,iforest,scs-split,7079,7004,6979,0,1
+drift over 500,26,iforest,flag,2479,2344,,,
+drift over 500,26,iforest,scs,2410,2310,2310,1,0
+drift over 500,26,iforest,scs-split,2410,2236,2310,1,0
+drift over 2000,26,iforest,scs,3393,3293,3293,1,0
+drift over 2000,26,iforest,scs-split,3393,2697,3293,1,0
+drift over 2000,26,iforest,flag,,,,,
+no shift,26,knn,flag,,,,,
+no shift,26,knn,scs,,,,,
+no shift,26,knn,scs-split,,,,,
+sudden,26,knn,flag,2019,2001,,,
+sudden,26,knn,scs,2031,1931,1931,1,0
+sudden,26,knn,scs-split,2031,2001,1931,1,0
+sustained anomaly,26,knn,flag,4030,4000,,,
+sustained anomaly,26,knn,flag,5038,5000,,,
+sustained anomaly,26,knn,scs,4037,3937,3937,1,0
+sustained anomaly,26,knn,scs,5081,4981,4981,0,1
+sustained anomaly,26,knn,scs-split,4037,4000,3937,1,0
+sustained anomaly,26,knn,scs-split,5081,5000,4981,0,1
+two anomalies,26,knn,flag,4030,4000,,,
+two anomalies,26,knn,flag,5038,5000,,,
+two anomalies,26,knn,flag,6035,6009,,,
+two anomalies,26,knn,flag,7039,7001,,,
+two anomalies,26,knn,scs,4037,3937,3937,1,0
+two anomalies,26,knn,scs,5081,4981,4981,0,1
+two anomalies,26,knn,scs,6041,5941,5941,1,1
+two anomalies,26,knn,scs,7082,6982,6982,0,1
+two anomalies,26,knn,scs-split,4037,4000,3937,1,0
+two anomalies,26,knn,scs-split,5081,5000,4981,0,1
+two anomalies,26,knn,scs-split,6041,6009,5941,1,1
+two anomalies,26,knn,scs-split,7082,7001,6982,0,1
+drift over 500,26,knn,flag,2475,2344,,,
+drift over 500,26,knn,scs,2405,2305,2305,1,0
+drift over 500,26,knn,scs-split,2405,2236,2305,1,0
+drift over 2000,26,knn,scs,3367,3267,3267,1,0
+drift over 2000,26,knn,scs-split,3367,2697,3267,1,0
+drift over 2000,26,knn,flag,,,,,
+no shift,27,iforest,flag,,,,,
+no shift,27,iforest,scs,,,,,
+no shift,27,iforest,scs-split,,,,,
+sudden,27,iforest,flag,2024,1997,,,
+sudden,27,iforest,scs,2040,1940,1940,1,0
+sudden,27,iforest,scs-split,2040,1997,1940,1,0
+sustained anomaly,27,iforest,flag,4026,4000,,,
+sustained anomaly,27,iforest,flag,5034,5000,,,
+sustained anomaly,27,iforest,scs,4044,3944,3944,1,0
+sustained anomaly,27,iforest,scs,5070,4970,4970,0,1
+sustained anomaly,27,iforest,scs-split,4044,4000,3944,1,0
+sustained anomaly,27,iforest,scs-split,5070,5000,4970,0,1
+two anomalies,27,iforest,flag,4026,4000,,,
+two anomalies,27,iforest,flag,5034,5000,,,
+two anomalies,27,iforest,flag,6022,6000,,,
+two anomalies,27,iforest,flag,7035,6997,,,
+two anomalies,27,iforest,scs,4044,3944,3944,1,0
+two anomalies,27,iforest,scs,5070,4970,4970,0,1
+two anomalies,27,iforest,scs,6043,5943,5943,1,1
+two anomalies,27,iforest,scs,7071,6971,6971,0,1
+two anomalies,27,iforest,scs-split,4044,4000,3944,1,0
+two anomalies,27,iforest,scs-split,5070,5000,4970,0,1
+two anomalies,27,iforest,scs-split,6043,6000,5943,1,1
+two anomalies,27,iforest,scs-split,7071,6997,6971,0,1
+drift over 500,27,iforest,flag,2392,2244,,,
+drift over 500,27,iforest,scs,2366,2266,2266,1,0
+drift over 500,27,iforest,scs-split,2366,2244,2266,1,0
+drift over 2000,27,iforest,scs,3485,3385,3385,1,0
+drift over 2000,27,iforest,scs-split,3485,2790,3385,1,0
+drift over 2000,27,iforest,flag,,,,,
+no shift,27,knn,flag,,,,,
+no shift,27,knn,scs,,,,,
+no shift,27,knn,scs-split,,,,,
+sudden,27,knn,flag,2026,1999,,,
+sudden,27,knn,scs,2036,1936,1936,1,0
+sudden,27,knn,scs-split,2036,1997,1936,1,0
+sustained anomaly,27,knn,flag,4025,4000,,,
+sustained anomaly,27,knn,flag,5036,5000,,,
+sustained anomaly,27,knn,scs,4044,3944,3944,1,0
+sustained anomaly,27,knn,scs,5078,4978,4978,0,1
+sustained anomaly,27,knn,scs-split,4044,4000,3944,1,0
+sustained anomaly,27,knn,scs-split,5078,5000,4978,0,1
+two anomalies,27,knn,flag,4025,4000,,,
+two anomalies,27,knn,flag,5036,5000,,,
+two anomalies,27,knn,flag,6020,6000,,,
+two anomalies,27,knn,flag,7040,6997,,,
+two anomalies,27,knn,scs,4044,3944,3944,1,0
+two anomalies,27,knn,scs,5078,4978,4978,0,1
+two anomalies,27,knn,scs,6038,5938,5938,1,1
+two anomalies,27,knn,scs,7082,6982,6982,0,1
+two anomalies,27,knn,scs-split,4044,4000,3944,1,0
+two anomalies,27,knn,scs-split,5078,5000,4978,0,1
+two anomalies,27,knn,scs-split,6038,6000,5938,1,1
+two anomalies,27,knn,scs-split,7082,6997,6982,0,1
+drift over 500,27,knn,flag,2377,2244,,,
+drift over 500,27,knn,scs,2366,2266,2266,1,0
+drift over 500,27,knn,scs-split,2366,2244,2266,1,0
+drift over 2000,27,knn,scs,3480,3380,3380,1,0
+drift over 2000,27,knn,scs-split,3480,2770,3380,1,0
+drift over 2000,27,knn,flag,,,,,
+no shift,28,iforest,flag,,,,,
+no shift,28,iforest,scs,,,,,
+no shift,28,iforest,scs-split,,,,,
+sudden,28,iforest,flag,2026,1999,,,
+sudden,28,iforest,scs,2051,1951,1951,1,0
+sudden,28,iforest,scs-split,2051,1999,1951,1,0
+sustained anomaly,28,iforest,flag,4021,4000,,,
+sustained anomaly,28,iforest,flag,5011,5000,,,
+sustained anomaly,28,iforest,scs,4037,3937,3937,1,0
+sustained anomaly,28,iforest,scs,5045,4945,4945,0,1
+sustained anomaly,28,iforest,scs-split,4037,4000,3937,1,0
+sustained anomaly,28,iforest,scs-split,5045,5000,4945,0,1
+two anomalies,28,iforest,flag,4021,4000,,,
+two anomalies,28,iforest,flag,5011,5000,,,
+two anomalies,28,iforest,flag,6028,6000,,,
+two anomalies,28,iforest,flag,7031,6999,,,
+two anomalies,28,iforest,scs,4037,3937,3937,1,0
+two anomalies,28,iforest,scs,5045,4945,4945,0,1
+two anomalies,28,iforest,scs,6046,5946,5946,2,0
+two anomalies,28,iforest,scs,7065,6965,6965,0,1
+two anomalies,28,iforest,scs-split,4037,4000,3937,1,0
+two anomalies,28,iforest,scs-split,5045,5000,4945,0,1
+two anomalies,28,iforest,scs-split,6046,6000,5946,2,0
+two anomalies,28,iforest,scs-split,7065,6999,6965,0,1
+drift over 500,28,iforest,flag,2376,2182,,,
+drift over 500,28,iforest,scs,2372,2272,2272,1,0
+drift over 500,28,iforest,scs-split,2372,2182,2272,1,0
+drift over 2000,28,iforest,scs,3241,3141,3141,1,0
+drift over 2000,28,iforest,scs-split,3241,2647,3141,1,0
+drift over 2000,28,iforest,flag,,,,,
+no shift,28,knn,flag,,,,,
+no shift,28,knn,scs,,,,,
+no shift,28,knn,scs-split,,,,,
+sudden,28,knn,flag,2027,1999,,,
+sudden,28,knn,scs,2053,1953,1953,1,0
+sudden,28,knn,scs-split,2053,1999,1953,1,0
+sustained anomaly,28,knn,flag,4021,3993,,,
+sustained anomaly,28,knn,flag,5022,4973,,,
+sustained anomaly,28,knn,scs,4035,3935,3935,1,0
+sustained anomaly,28,knn,scs,5053,4953,4953,0,1
+sustained anomaly,28,knn,scs-split,4035,3993,3935,1,0
+sustained anomaly,28,knn,scs-split,5053,4999,4953,0,1
+two anomalies,28,knn,flag,4021,3993,,,
+two anomalies,28,knn,flag,5022,4973,,,
+two anomalies,28,knn,flag,6026,6000,,,
+two anomalies,28,knn,flag,7041,7000,,,
+two anomalies,28,knn,scs,4035,3935,3935,1,0
+two anomalies,28,knn,scs,5053,4953,4953,0,1
+two anomalies,28,knn,scs,6046,5946,5946,1,1
+two anomalies,28,knn,scs,7075,6975,6975,0,1
+two anomalies,28,knn,scs-split,4035,3993,3935,1,0
+two anomalies,28,knn,scs-split,5053,4999,4953,0,1
+two anomalies,28,knn,scs-split,6046,6000,5946,1,1
+two anomalies,28,knn,scs-split,7075,7000,6975,0,1
+drift over 500,28,knn,flag,2376,2182,,,
+drift over 500,28,knn,flag,2522,2439,,,
+drift over 500,28,knn,scs,2379,2279,2279,1,0
+drift over 500,28,knn,scs-split,2379,2238,2279,1,0
+drift over 2000,28,knn,scs,3421,3321,3321,1,0
+drift over 2000,28,knn,scs-split,3421,2634,3321,1,0
+drift over 2000,28,knn,flag,,,,,
+no shift,29,iforest,flag,,,,,
+no shift,29,iforest,scs,,,,,
+no shift,29,iforest,scs-split,,,,,
+sudden,29,iforest,flag,2025,1995,,,
+sudden,29,iforest,scs,2042,1942,1942,1,0
+sudden,29,iforest,scs-split,2042,1995,1942,1,0
+sustained anomaly,29,iforest,flag,4026,4001,,,
+sustained anomaly,29,iforest,flag,5030,5000,,,
+sustained anomaly,29,iforest,scs,4048,3948,3948,1,0
+sustained anomaly,29,iforest,scs,5072,4972,4972,0,1
+sustained anomaly,29,iforest,scs-split,4048,4001,3948,1,0
+sustained anomaly,29,iforest,scs-split,5072,5000,4972,0,1
+two anomalies,29,iforest,flag,4026,4001,,,
+two anomalies,29,iforest,flag,5030,5000,,,
+two anomalies,29,iforest,flag,6029,6004,,,
+two anomalies,29,iforest,flag,7029,7000,,,
+two anomalies,29,iforest,scs,4048,3948,3948,1,0
+two anomalies,29,iforest,scs,5072,4972,4972,0,1
+two anomalies,29,iforest,scs,6049,5949,5949,1,1
+two anomalies,29,iforest,scs,7064,6964,6964,0,1
+two anomalies,29,iforest,scs-split,4048,4001,3948,1,0
+two anomalies,29,iforest,scs-split,5072,5000,4972,0,1
+two anomalies,29,iforest,scs-split,6049,6001,5949,1,1
+two anomalies,29,iforest,scs-split,7064,7000,6964,0,1
+drift over 500,29,iforest,flag,2486,2283,,,
+drift over 500,29,iforest,scs,2371,2271,2271,1,0
+drift over 500,29,iforest,scs-split,2371,2184,2271,1,0
+drift over 2000,29,iforest,scs,3292,3192,3192,1,0
+drift over 2000,29,iforest,scs-split,3292,2750,3192,1,0
+drift over 2000,29,iforest,flag,,,,,
+no shift,29,knn,flag,,,,,
+no shift,29,knn,scs,,,,,
+no shift,29,knn,scs-split,,,,,
+sudden,29,knn,flag,2027,1995,,,
+sudden,29,knn,scs,2041,1941,1941,1,0
+sudden,29,knn,scs-split,2041,1995,1941,1,0
+sustained anomaly,29,knn,flag,4031,4001,,,
+sustained anomaly,29,knn,flag,5033,5000,,,
+sustained anomaly,29,knn,scs,4051,3951,3951,1,0
+sustained anomaly,29,knn,scs,5080,4980,4980,0,1
+sustained anomaly,29,knn,scs-split,4051,4001,3951,1,0
+sustained anomaly,29,knn,scs-split,5080,5000,4980,0,1
+two anomalies,29,knn,flag,4031,4001,,,
+two anomalies,29,knn,flag,5033,5000,,,
+two anomalies,29,knn,flag,6026,6004,,,
+two anomalies,29,knn,flag,7036,7000,,,
+two anomalies,29,knn,scs,4051,3951,3951,1,0
+two anomalies,29,knn,scs,5080,4980,4980,0,1
+two anomalies,29,knn,scs,6046,5946,5946,1,1
+two anomalies,29,knn,scs,7075,6975,6975,0,1
+two anomalies,29,knn,scs-split,4051,4001,3951,1,0
+two anomalies,29,knn,scs-split,5080,5000,4980,0,1
+two anomalies,29,knn,scs-split,6046,6004,5946,1,1
+two anomalies,29,knn,scs-split,7075,7000,6975,0,1
+drift over 500,29,knn,flag,2401,2207,,,
+drift over 500,29,knn,flag,2506,2364,,,
+drift over 500,29,knn,scs,2377,2277,2277,1,0
+drift over 500,29,knn,scs-split,2377,2204,2277,1,0
+drift over 2000,29,knn,scs,3297,3197,3197,1,0
+drift over 2000,29,knn,scs-split,3297,2750,3197,1,0
+drift over 2000,29,knn,flag,,,,,

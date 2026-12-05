@@ -1,0 +1,3 @@
+policy,raises_after_anomaly,window_start_minus_end_median,window_start_minus_end_min,window_start_minus_end_max,window_inside_anomaly,alarms_from_anomaly_share_median,checked_share_anomaly_alarms_median,est_median,true_fa_window_median,raises_with_after_anomaly_evidence_only,seeds
+"raise on confirmed false alarms, since last SCS boundary",85,-35.0,-36,311,80,0.7333,0.1333,0.0925,0.045,5,0 3 5 7 8 9
+"raise on confirmed false alarms, since last SCS boundary, LS split",21,-1.0,-1,311,13,0.0,,0.0808,0.0791,21,8

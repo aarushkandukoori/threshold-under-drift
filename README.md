@@ -17,6 +17,11 @@ the false-alarm rule's raises right after an anomaly came from, with a fix. See
 [the section below](#second-follow-up---explicit-confirmations-and-stale-feedback) and the 3-page
 write-up in [note/explicit-confirmations-and-stale-feedback.pdf](note/explicit-confirmations-and-stale-feedback.pdf).
 
+**Third follow-up (December 2026):** SCS-style segment boundaries, found online from past scores
+only, as the reset points of the false-alarm rule's evidence window. See
+[the section below](#third-follow-up---scs-style-segment-boundaries-as-reset-points) and the 2-page
+write-up in [note/causal-segment-resets.pdf](note/causal-segment-resets.pdf).
+
 ![Recover fast vs absorb a sustained anomaly](results/fig3_recover_vs_absorb.png)
 
 ## Setup
@@ -329,6 +334,84 @@ changes in kNN scores after the shift), and the estimate now starts where the ch
 where it was flagged (starting at the flag dropped the first checks after a shift and slowed recovery
 on seed 0). Seeds 5 and 7 were run once to test the code. Nothing else was tuned. Every seed is reported.
 
+## Third follow-up - SCS-style segment boundaries as reset points
+
+The since-last-change version above resets the false-alarm rule's evidence window at changes
+found by `flag_changes`. Here the reset points come from SCS-style segment boundaries instead. A
+boundary only decides which alarms and returned labels count; the cap still goes up only on an
+explicitly confirmed false positive. Code in `src/thresholds.py` (`scs_boundaries`) and
+`src/feedback.py` (`reset_points`), runs in `src/run_segments.py`, tables and the figure in
+`src/summarize_segments.py`. A 2-page write-up is in
+[note/causal-segment-resets.pdf](note/causal-segment-resets.pdf).
+
+**What changed in the code**
+
+- The paper's SCS segments the whole series with APCA or k-means, which needs the future. Online,
+  the boundaries come from the segmenter already inside the SCS-style rule (settings of 16 November,
+  never tuned): a new segment starts when the mean of the last 100 scores is more than 0.75 segment
+  SDs from the current segment's mean, and a matching earlier segment is reopened. Every switch is
+  a boundary. The switch made after seeing point t is used from point t + 1 on. Labels are never used.
+- `scs_boundaries` returns the reset points in two placements:
+  - *window* - where the segmenter starts the new segment: the first of the 100 scores that
+    triggered the switch.
+  - *LS split* - the least-squares split of the scores since the previous reset point (the split
+    APCA uses: it minimizes the summed squared deviations from the two means), at least 10 points
+    from either end.
+- `raise_on_false_alarms(..., changes="scs")` and `changes="scs-split"` use them. `scs_style` can
+  now log its switches; the alarms it gives are unchanged.
+- The since-last-change version and the fixed threshold were run again in the same jobs: all 5,400
+  rows match the saved `fix_runs*.csv` and `explicit_runs*.csv` (`results/segment_check.csv`).
+
+**Results** (same streams, detectors, delay and capacity settings and grading as the second
+follow-up; `results/summary_segments_ref.csv`)
+
+![Segment boundaries as reset points](results/fig13_segment_resets.png)
+
+| Version of the false-alarm rule | Runs with a raise right after the anomaly (of 190) | Runs with a raise, no anomaly (of 190) | Runs where the second anomaly was missed at exactly the fixed rate (of 190) | Second anomaly missed | Points to recover |
+|---|---|---|---|---|---|
+| (fixed threshold) | - | - | - | 61% | never |
+| 24 November | 96 | 18 | 94 | 75% ± 11 | 416 ± 45 |
+| since last change | 18 | 18 | 174 | 63% ± 4 | 424 ± 41 |
+| since last SCS boundary, window | 69 | 18 | 126 | 72% ± 11 | 410 ± 47 |
+| since last SCS boundary, LS split | 18 | 18 | 174 | 63% ± 4 | 424 ± 41 |
+
+The first three number columns count runs over all 19 delay and capacity settings x 10 seeds
+(Isolation Forest). The last two are at the reference setting, mean over 10 seeds (± is a 95%
+interval). Every version missed the same share of the sustained anomaly as the fixed threshold
+(62%) in all 190 runs.
+
+- Where the reset goes decides it. The segmenter starts a new segment at the start of its
+  100-point test window, so the window placement put the reset at the anomaly's end inside the
+  anomaly in all 60 runs (30 seeds x 2 detectors; a median of about 30 points before the end with
+  Isolation Forest, 22 with kNN). The evidence then counted the anomaly's alarms again: across the
+  85 raises right after the anomaly (Isolation Forest, all 19 settings), a median 73% of the counted
+  alarms were the anomaly's, about 13% of
+  those had been checked, and the estimate (median 9.2%) was about twice the real false-alarm rate
+  in the window (median 4.5%). With evidence from after the anomaly only, 5 of the 85 would have
+  happened, all in seed 8 (`results/summary_segment_raises.csv`).
+- Placed at the least-squares split, the SCS boundaries gave the same reset points as the change
+  test in 153 of 180 runs with a true change (seeds 0 to 29, both detectors), and the same numbers
+  in every run of both anomaly streams; on the sudden shift 13 of 240 runs differ. Runs with a raise
+  right after the anomaly: 18 of 190, all seed 8, the seed where the rule also raises with no anomaly.
+- The segmenter finds a change later than the change test (a median of about 40 to 60 points
+  after it, against 26 to 31), never fired on the stream with no change (0 of 60 runs; the change
+  test fired once in 60) and fired once in every run of the slow 2,000-point drift, which the change
+  test caught in 2 of 30 runs per detector (`results/summary_segment_boundaries.csv`). False alarms
+  during the drifts moved little: 8.0% (LS split) against 8.9% (change test) for the 500-point
+  drift and 5.4% for both on the 2,000-point drift (Isolation Forest, reference setting).
+- Recovery from a real shift was about the same for every version (table above). With explicit
+  confirmations only, rare confirmations still cost recovery: 1,928 points (window) and 2,121
+  (LS split and change test) when a tenth of the false positives are confirmed
+  (`results/summary_segments_explicit.csv`).
+- kNN and 20 fresh seeds (10 to 29, reference setting) give the same picture. Runs with a raise
+  right after the anomaly on the fresh seeds: 6 of 20 for the 24 November version with either
+  detector, 7 of 20 (Isolation Forest) and 4 of 20 (kNN) with the window placement, and 0 of 20
+  with the LS split and with the change test.
+
+**Settings.** The segmenter's settings (100 recent points, 0.75 segment SDs) are the ones picked
+once for the SCS-style rule on 16 November. Both placements, and the 10-point edge of the split,
+were fixed before the first run. Nothing was tuned on these results.
+
 ## Run it
 
 ```
@@ -337,8 +420,9 @@ pip install -r requirements.txt
 python3 -m pytest -q tests
 ```
 
-The first test runs in about 2 minutes on a laptop CPU; the feedback sweep and each part of the
-second follow-up take a few more minutes with 3 to 4 worker processes (set `WORKERS` to change that).
+The first test runs in about 2 minutes on a laptop CPU; the feedback sweep, each part of the
+second follow-up and the third follow-up take a few more minutes with 3 to 4 worker processes (set
+`WORKERS` to change that).
 Runs are seeded, so repeat runs give the same CSVs.
 
 Files - `src/streams.py` (data), `src/detectors.py`, `src/thresholds.py` (score-only rules and the
@@ -346,7 +430,8 @@ confirmed-normal rule), `src/feedback.py` (delays, checks and the feedback rules
 `src/run_all.py` and `src/summarize.py` (first test), `src/run_feedback.py` and
 `src/summarize_feedback.py` (follow-up), `src/run_confirmations.py`,
 `src/summarize_confirmations.py`, `src/check_change_test.py` and `src/make_explorer.py` (second
-follow-up; the explorer page and demo video are in `docs/`). Tests check that every rule is past-only
+follow-up; the explorer page and demo video are in `docs/`), `src/run_segments.py` and
+`src/summarize_segments.py` (third follow-up). Tests check that every rule is past-only
 (changing future scores or labels never changes a past alarm), that the fixed rule hits its budget on
 i.i.d. scores, that the confirmed-normal rule does not absorb a labeled block, that flipping the true
 label of a point nobody checked changes nothing, that silence never raises the false-alarm rule's
@@ -355,7 +440,12 @@ second follow-up adds tests that `changes=None` matches a frozen copy of the 24 
 flipping the true label of a ticket that closed with no explicit outcome changes nothing, that the
 change test is past-only, finds a step within 100 points (start within 10) and stays quiet on 20,000
 points with no change, that the new estimate does not raise after the sustained anomaly in seed 5
-while the old one does, and that it still recovers from a real shift.
+while the old one does, and that it still recovers from a real shift. The third follow-up adds
+tests that the segment boundaries are exactly the switches of the SCS-style rule's segmenter, that
+they are past-only, find a step within 100 points (the split within 10) and stay quiet on 20,000
+points with no change, that the reset rules can be named, that ambiguous closures still change
+nothing, and that on seed 5 the window placement lets the anomaly back into the evidence while the
+split does not.
 
 ## Limits
 
@@ -369,6 +459,9 @@ while the old one does, and that it still recovers from a real shift.
   alarms (seed 8) stays and a later anomaly is missed more. Labels and explicit outcomes are always
   right, whether a ticket gets an explicit outcome does not depend on the alert, and the change test
   was only tried on these streams, where changes are clean steps or ramps.
+- Third follow-up: the boundaries come from my online stand-in for SCS's segmentation, with
+  untuned settings; the paper's APCA and k-means segmentations run offline and were not tried
+  online here. The same clean steps and ramps apply, and the cap still never comes back down.
 
 ## Credit
 

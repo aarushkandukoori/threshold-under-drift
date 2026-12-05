@@ -1,0 +1,4 @@
+part,policy,rows_run_again,rows_matched,columns_differing
+A,"raise on confirmed false alarms, since last change",1440,1440,
+A,fixed,360,360,
+B,"raise on confirmed false alarms, since last change",3600,3600,
