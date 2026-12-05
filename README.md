@@ -355,8 +355,8 @@ explicitly confirmed false positive. Code in `src/thresholds.py` (`scs_boundarie
   - *window* - where the segmenter starts the new segment: the first of the 100 scores that
     triggered the switch.
   - *LS split* - the least-squares split of the scores since the previous reset point (the split
-    APCA uses: it minimizes the summed squared deviations from the two means), at least 10 points
-    from either end.
+    APCA uses: it minimizes the summed squared deviations from the two means; `flag_changes` places
+    its reset with the same split), at least 10 points from either end.
 - `raise_on_false_alarms(..., changes="scs")` and `changes="scs-split"` use them. `scs_style` can
   now log its switches; the alarms it gives are unchanged.
 - The since-last-change version and the fixed threshold were run again in the same jobs: all 5,400
@@ -378,7 +378,7 @@ follow-up; `results/summary_segments_ref.csv`)
 The first three number columns count runs over all 19 delay and capacity settings x 10 seeds
 (Isolation Forest). The last two are at the reference setting, mean over 10 seeds (± is a 95%
 interval). Every version missed the same share of the sustained anomaly as the fixed threshold
-(62%) in all 190 runs.
+(62% on average) in all 190 runs.
 
 - Where the reset goes decides it. The segmenter starts a new segment at the start of its
   100-point test window, so the window placement put the reset at the anomaly's end inside the
@@ -389,9 +389,10 @@ interval). Every version missed the same share of the sustained anomaly as the f
   those had been checked, and the estimate (median 9.2%) was about twice the real false-alarm rate
   in the window (median 4.5%). With evidence from after the anomaly only, 5 of the 85 would have
   happened, all in seed 8 (`results/summary_segment_raises.csv`).
-- Placed at the least-squares split, the SCS boundaries gave the same reset points as the change
-  test in 153 of 180 runs with a true change (seeds 0 to 29, both detectors), and the same numbers
-  in every run of both anomaly streams; on the sudden shift 13 of 240 runs differ. Runs with a raise
+- Placed at the least-squares split, the split the change test also uses (so only the trigger
+  differs), the SCS boundaries gave the same reset points as the change test in 153 of 180 runs
+  with a true change (seeds 0 to 29, both detectors), and the same numbers in every run of both
+  anomaly streams; on the sudden shift 13 of 240 runs differ. Runs with a raise
   right after the anomaly: 18 of 190, all seed 8, the seed where the rule also raises with no anomaly.
 - The segmenter finds a change later than the change test (a median of about 40 to 60 points
   after it, against 26 to 31), never fired on the stream with no change (0 of 60 runs; the change
